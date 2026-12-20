@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>مدينة صندوق العجائب — كل مشترك له بيت</title>
-<meta name="description" content="مدينة صحراوية تفاعلية من 1000 قطعة أرض: كل مشترك في قناة صندوق العجائب يتبنيله بيت، وكل تعليق يتكتب اسم صاحبه على بيته.">
+<meta name="description" content="مدينة صحراوية تفاعلية من 1000 قطعة أرض: كل مشترك يتبنيله بيت، وكل لايك جندي، وكل تعليق اسم على البيت ودبابة، وكل مشاركة مدفع، ضد مدينة منافسة عندها 100 ألف بيت وجيش مليون.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;700;900&display=swap" rel="stylesheet">
 <style>
@@ -32,6 +32,12 @@
   #search button{border:0;border-radius:10px;padding:9px 14px;background:#0e9594;color:#fff;
     font-family:inherit;font-weight:700;cursor:pointer}
   #search button:hover{background:#12b5b4}
+  #versus{top:150px;left:14px;width:min(330px,82vw)}
+  #versus h2{font-size:17px;color:#f7b733;margin-bottom:8px;text-align:center}
+  .vs-row{display:flex;justify-content:space-between;gap:8px;padding:5px 0;border-bottom:1px dashed rgba(255,255,255,.25);font-size:13px}
+  .vs-row b{color:#ffd27a;white-space:nowrap}
+  .vs-head{font-weight:900;color:#8ef0b3}.vs-rival{font-weight:900;color:#ff9a8a}
+  #rules{margin-top:10px;font-size:13px;line-height:1.9;font-weight:700}
   #cta{bottom:52px;right:50%;transform:translateX(50%);text-align:center;width:min(560px,92vw)}
   #cta p{font-size:clamp(14px,3vw,18px);font-weight:700;margin-bottom:10px}
   #cta a{display:inline-block;background:#e62117;color:#fff;text-decoration:none;font-weight:900;
@@ -41,7 +47,8 @@
     background:rgba(43,24,54,.7);border-radius:999px;padding:6px 14px}
   footer{position:fixed;bottom:0;right:0;left:0;z-index:10;text-align:center;padding:8px;
     font-size:13px;font-weight:700;color:#fff;background:rgba(43,24,54,.78)}
-  @media(max-width:640px){#side{top:auto;bottom:212px;width:min(250px,72vw);padding:10px 14px}
+  @media(max-width:640px){#versus{top:132px;width:min(250px,72vw);padding:10px 14px}.vs-row{font-size:11px}#rules{font-size:11px;line-height:1.7}
+    #side{top:auto;bottom:212px;width:min(250px,72vw);padding:10px 14px}
     .mile{font-size:12px;padding:3px 0}#storm{font-size:13px}#hint{display:none}}
 </style>
 <script type="importmap">
@@ -55,7 +62,7 @@
 <header class="panel" id="head">
   <div>
     <h1>🌇 مدينة صندوق العجائب</h1>
-    <p>مدينة صحراوية من 1000 قطعة أرض — كل مشترك يتبنيله بيت، وكل تعليق يتكتب اسم صاحبه على بيته</p>
+    <p>مدينة صحراوية من 1000 قطعة أرض — كل مشترك بيت، وكل لايك جندي، وكل تعليق اسم ودبابة، وكل مشاركة مدفع</p>
   </div>
   <div id="counter">المشتركون … من 1000</div>
 </header>
@@ -72,10 +79,16 @@
   </div>
 </aside>
 
+<aside class="panel" id="versus">
+  <h2>⚔️ المواجهة</h2>
+  <div id="vsRows"></div>
+  <div id="rules">🏠 الاشتراك = بيت<br>🪖 اللايك = جندي يحمي المدينة<br>💬 التعليق = اسمك على بيتك + دبابة<br>📤 المشاركة = مدفع</div>
+</aside>
+
 <div class="panel" id="houseInfo"></div>
 
 <div class="panel" id="cta">
-  <p>عايز بيت باسمك في المدينة؟ اشترك واكتب اسمك في التعليقات 👇</p>
+  <p>ساعد مدينتنا ضد المدينة المنافسة: اشترك لبيت، لايك لجندي، تعليق لدبابة، مشاركة لمدفع 👇</p>
   <a href="https://www.youtube.com/@sanduqalajaib?sub_confirmation=1" target="_blank" rel="noopener">اشترك في صندوق العجائب 📦</a>
 </div>
 
@@ -93,6 +106,18 @@ const data = await fetch('data.json').then(r=>r.json())
   .catch(()=>({subscribers:11,names:{},storm_nights_left:7}));
 const SUBS = Math.max(0, Math.min(data.subscribers|0, TOTAL));
 const NAMES = data.names || {};
+const RIVAL = data.rival_city || {houses:100000,soldiers:500000,planes:500000,army_power:1000000};
+const POWER = data.our_power || {houses:SUBS,soldiers:0,tanks:0,cannons:0};
+const fmt = n => Number(n||0).toLocaleString('en-US');
+document.getElementById('vsRows').innerHTML = `
+  <div class="vs-row vs-head"><span>🏙️ مدينتنا</span><b>${fmt(POWER.houses)} بيت</b></div>
+  <div class="vs-row"><span>🪖 جنودنا (لايكات)</span><b>${fmt(POWER.soldiers)}</b></div>
+  <div class="vs-row"><span>🛡️ دباباتنا (تعليقات)</span><b>${fmt(POWER.tanks)}</b></div>
+  <div class="vs-row"><span>💥 مدافعنا (مشاركات)</span><b>${fmt(POWER.cannons)}</b></div>
+  <div class="vs-row vs-rival"><span>🏴 المدينة المنافسة</span><b>${fmt(RIVAL.houses)} بيت</b></div>
+  <div class="vs-row"><span>🪖 جنودها</span><b>${fmt(RIVAL.soldiers)}</b></div>
+  <div class="vs-row"><span>✈️ طياراتها</span><b>${fmt(RIVAL.planes)}</b></div>
+  <div class="vs-row"><span>⚔️ قوة جيشها</span><b>${fmt(RIVAL.army_power)}</b></div>`;
 
 // ---------- واجهة ----------
 document.getElementById('counter').textContent = `المشتركون ${SUBS} من 1000`;
