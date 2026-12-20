@@ -6,11 +6,12 @@
   "14": "عبدالله",
   "15": "غسان",
   "16": "إسلام",
-  "17": "AmmarAmr"
+  "17": "AmmarAmr",
+  "18": "ادم"
  },
  "previous_subscribers": 25,
  "storm_nights_left": 6,
- "subscribers": 35,
+ "subscribers": 37,
  "rival_city": {
   "houses": 100000,
   "soldiers": 500000,
@@ -18,14 +19,14 @@
   "army_power": 1000000
  },
  "our_power": {
-  "houses": 35,
-  "soldiers": 24,
-  "tanks": 6,
+  "houses": 37,
+  "soldiers": 29,
+  "tanks": 7,
   "cannons": 2,
   "sources": {
-   "houses": "subscribers, YouTube Studio check 2026-12-20 20:41 Cairo",
-   "soldiers": "likes on city episodes 1-4, YouTube Studio analytics 2026-12-20: 12+2+9+1",
-   "tanks": "6 documented commenters; newest @AmmarAmr-l8z3z on episode 4",
+   "houses": "subscribers, YouTube Studio check 2026-12-20 21:36-21:42 Cairo",
+   "soldiers": "likes on city episodes 1-4, YouTube Studio analytics 2026-12-20: 12+2+9+6",
+   "tanks": "7 documented commenters; newest @Ademn.w (ادم) on episode 4",
    "cannons": "shares on city episodes 1-4, YouTube Studio analytics 2026-12-20: 2+0+0+0"
   }
  },
