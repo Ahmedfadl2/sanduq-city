@@ -11,7 +11,7 @@
  },
  "previous_subscribers": 25,
  "storm_nights_left": 6,
- "subscribers": 37,
+ "subscribers": 39,
  "rival_city": {
   "houses": 100000,
   "soldiers": 500000,
@@ -19,15 +19,15 @@
   "army_power": 1000000
  },
  "our_power": {
-  "houses": 37,
-  "soldiers": 29,
+  "houses": 39,
+  "soldiers": 33,
   "tanks": 7,
-  "cannons": 2,
+  "cannons": 3,
   "sources": {
-   "houses": "subscribers, YouTube Studio check 2026-12-20 21:36-21:42 Cairo",
-   "soldiers": "likes on city episodes 1-4, YouTube Studio analytics 2026-12-20: 12+2+9+6",
-   "tanks": "7 documented commenters; newest @Ademn.w (ادم) on episode 4",
-   "cannons": "shares on city episodes 1-4, YouTube Studio analytics 2026-12-20: 2+0+0+0"
+   "houses": "subscribers, YouTube Studio check 2026-12-20 22:36-22:39 Cairo",
+   "soldiers": "likes on city episodes 1-4, YouTube Studio analytics 2026-12-20: 12+2+9+10",
+   "tanks": "7 documented commenters; newest @Ademn.w (ادم) on episode 4; no new commenters 2026-12-20 22:36 check",
+   "cannons": "shares on city episodes 1-4, YouTube Studio analytics 2026-12-20: 2+0+0+1"
   }
  },
  "rules": {
