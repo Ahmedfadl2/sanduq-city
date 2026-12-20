@@ -20,12 +20,12 @@
   "houses": 34,
   "soldiers": 23,
   "tanks": 5,
-  "cannons": 0,
+  "cannons": 2,
   "sources": {
-   "houses": "subscribers, last check 2026-12-20 17:40 Cairo",
-   "soldiers": "likes on city episodes 1-3 public pages 2026-12-20: 12+2+9",
-   "tanks": "5 documented named commenters; total comment count unavailable",
-   "cannons": "share count unavailable, counted as 0"
+   "houses": "subscribers, YouTube Studio check 2026-12-20 18:36-18:38 Cairo",
+   "soldiers": "likes on city episodes 1-3, YouTube Studio analytics 2026-12-20: 12+2+9",
+   "tanks": "5 documented named commenters",
+   "cannons": "shares on city episodes 1-3, YouTube Studio analytics 2026-12-20: 2+0+0"
   }
  },
  "rules": {
