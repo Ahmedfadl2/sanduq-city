@@ -20,14 +20,14 @@
  },
  "our_power": {
   "houses": 39,
-  "soldiers": 31,
+  "soldiers": 32,
   "tanks": 7,
   "cannons": 3,
   "sources": {
-   "houses": "subscribers, YouTube Studio check 2026-12-20 23:36-23:39 Cairo",
-   "soldiers": "likes on city episodes 1-4, YouTube Studio analytics 2026-12-20 23:36 check: 12+2+9+8",
-   "tanks": "7 documented commenters; newest @Ademn.w (ادم) on episode 4; no new commenters 2026-12-20 23:36 check",
-   "cannons": "shares on city episodes 1-4, YouTube Studio analytics 2026-12-20 23:36 check: 2+0+0+1"
+   "houses": "subscribers, YouTube Studio check 2026-12-21 01:36-01:39 Cairo: 39 (unchanged)",
+   "soldiers": "likes on city episodes 1-5, YouTube Studio analytics 2026-12-21 01:36 check: 12+2+9+8+1",
+   "tanks": "7 documented commenters; no new commenters on episodes 1-5, 2026-12-21 01:36 check",
+   "cannons": "shares on city episodes 1-5, YouTube Studio analytics 2026-12-21 01:36 check: 2+0+0+1+0"
   }
  },
  "rules": {
