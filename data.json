@@ -1,5 +1,5 @@
 {
- "episode": 3,
+ "episode": 4,
  "names": {
   "12": "احمد الريمكس",
   "13": "KinanBenazzouz",
@@ -7,7 +7,7 @@
   "15": "غسان",
   "16": "إسلام"
  },
- "previous_subscribers": 20,
+ "previous_subscribers": 25,
  "storm_nights_left": 6,
  "subscribers": 34,
  "rival_city": {
@@ -22,7 +22,7 @@
   "tanks": 5,
   "cannons": 2,
   "sources": {
-   "houses": "subscribers, YouTube Studio check 2026-12-20 18:36-18:38 Cairo",
+   "houses": "subscribers, YouTube Studio check 2026-12-20 19:48-19:52 Cairo",
    "soldiers": "likes on city episodes 1-3, YouTube Studio analytics 2026-12-20: 12+2+9",
    "tanks": "5 documented named commenters",
    "cannons": "shares on city episodes 1-3, YouTube Studio analytics 2026-12-20: 2+0+0"
