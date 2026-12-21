@@ -7,11 +7,12 @@
   "15": "غسان",
   "16": "إسلام",
   "17": "AmmarAmr",
-  "18": "ادم"
+  "18": "ادم",
+  "19": "محمد"
  },
  "previous_subscribers": 25,
  "storm_nights_left": 6,
- "subscribers": 41,
+ "subscribers": 42,
  "rival_city": {
   "houses": 100000,
   "soldiers": 500000,
@@ -19,15 +20,15 @@
   "army_power": 1000000
  },
  "our_power": {
-  "houses": 41,
-  "soldiers": 32,
-  "tanks": 7,
+  "houses": 42,
+  "soldiers": 33,
+  "tanks": 8,
   "cannons": 3,
   "sources": {
-   "houses": "subscribers, YouTube Studio check 2026-12-21 09:36 Cairo: 41 (was 40)",
-   "soldiers": "likes on city episodes 1-5, YouTube Studio analytics 2026-12-21 09:36 check: 12+2+9+8+1",
-   "tanks": "7 documented commenters; no new commenters on episodes 1-5, 2026-12-21 09:36 check",
-   "cannons": "shares on city episodes 1-5, YouTube Studio analytics 2026-12-21 09:36 check: 2+0+0+1+0"
+   "houses": "subscribers, YouTube Studio check 2026-12-21 12:40 Cairo: 42 (was 41)",
+   "soldiers": "likes on city episodes 1-6, YouTube Studio analytics 2026-12-21 12:41 check: 12+2+9+8+1+1",
+   "tanks": "8 documented commenters; new commenter محمد (@mr-moon_7sc) on episode 6, 2026-12-21 12:40 check",
+   "cannons": "shares on city episodes 1-6, YouTube Studio analytics 2026-12-21 12:41 check: 2+0+0+1+0+0"
   }
  },
  "rules": {
