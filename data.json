@@ -26,14 +26,14 @@
  },
  "our_power": {
   "houses": 50,
-  "soldiers": 51,
+  "soldiers": 52,
   "tanks": 13,
   "cannons": 4,
   "sources": {
-   "houses": "subscribers, YouTube Studio check 2026-12-21 19:49-19:53 Cairo: 50 (no change)",
-   "soldiers": "likes on city episodes 1-6, YouTube Studio analytics 2026-12-21 19:49-19:53 check: 12+2+9+8+1+19",
+   "houses": "subscribers, YouTube Studio check 2026-12-21 20:36-20:41 Cairo: 50 (no change)",
+   "soldiers": "likes on city episodes 1-6, YouTube Studio analytics 2026-12-21 20:36-20:41 check: 12+2+9+8+1+20",
    "tanks": "13 documented comment names (incl. -ninjatv1301 added with ep7, 2026-12-21)",
-   "cannons": "shares on city episodes 1-6, YouTube Studio analytics 2026-12-21 19:49-19:53 check: 2+0+0+1+0+1"
+   "cannons": "shares on city episodes 1-6, YouTube Studio analytics 2026-12-21 20:36-20:41 check: 2+0+0+1+0+1"
   }
  },
  "rules": {
