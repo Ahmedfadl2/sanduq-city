@@ -10,11 +10,13 @@
   "18": "ادم",
   "19": "محمد",
   "20": "جوليا عوض",
-  "21": "كريم"
+  "21": "كريم",
+  "22": "امير",
+  "23": "شهد"
  },
  "previous_subscribers": 25,
  "storm_nights_left": 6,
- "subscribers": 47,
+ "subscribers": 48,
  "rival_city": {
   "houses": 100000,
   "soldiers": 500000,
@@ -22,15 +24,15 @@
   "army_power": 1000000
  },
  "our_power": {
-  "houses": 47,
-  "soldiers": 46,
-  "tanks": 10,
+  "houses": 48,
+  "soldiers": 48,
+  "tanks": 12,
   "cannons": 3,
   "sources": {
-   "houses": "subscribers, YouTube Studio check 2026-12-21 14:36-14:40 Cairo: 47 (was 45)",
-   "soldiers": "likes on city episodes 1-6, YouTube Studio analytics 2026-12-21 14:36-14:40 check: 12+2+9+8+1+14",
-   "tanks": "10 documented commenters; new on ep6: @salemawad-u6r (جوليا عوض) and @Azizberriah (كريم), 2026-12-21 14:36-14:40 check",
-   "cannons": "shares on city episodes 1-6, YouTube Studio analytics 2026-12-21 14:36-14:40 check: 2+0+0+1+0+0"
+   "houses": "subscribers, YouTube Studio check 2026-12-21 15:36-15:48 Cairo: 48 (was 47)",
+   "soldiers": "likes on city episodes 1-6, YouTube Studio analytics 2026-12-21 15:36-15:48 check: 12+2+9+8+1+16",
+   "tanks": "12 documented comment names; new on ep6: @مويدالعويرات-ذ2ف3ت commented twice (امير house 22, شهد house 23), 2026-12-21 15:36-15:48 check",
+   "cannons": "shares on city episodes 1-6, YouTube Studio analytics 2026-12-21 15:36-15:48 check: 2+0+0+1+0+0"
   }
  },
  "rules": {
