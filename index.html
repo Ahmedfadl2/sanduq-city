@@ -82,7 +82,7 @@
 <aside class="panel" id="versus">
   <h2>⚔️ المواجهة</h2>
   <div id="vsRows"></div>
-  <div id="rules">🏠 الاشتراك = بيت<br>🪖 اللايك = جندي يحمي المدينة<br>💬 التعليق = اسمك على بيتك + دبابة<br>📤 المشاركة = مدفع</div>
+  <div id="rules">🏠 الاشتراك = بيت<br>🪖 اللايك = جندي يحمي المدينة<br>💬 التعليق = اسمك على بيتك + دبابة<br>📤 المشاركة = مدفع<br>⚔️ جيشنا ظاهر حوالين السور وفي الميدان</div>
 </aside>
 
 <div class="panel" id="houseInfo"></div>
@@ -874,6 +874,290 @@ let beacon=null;
   addLabel(g, locked?'🔒 القلعة — 1000':'✅ القلعة — 1000', 19.6, locked, .95);
 }
 
+// ---------- جيش المدينة: جنود ودبابات ومدافع بعددهم الحقيقي من data.json ----------
+// العدد بييجي من our_power، فكل تحديث ساعي لملف data.json بيغيّر الجيش الظاهر تلقائياً.
+const armyCount = n => Math.min(4000, Math.max(0, Math.floor(Number(n)||0)));
+const ARMY = {
+  soldiers: armyCount(POWER.soldiers),
+  tanks: armyCount(POWER.tanks),
+  cannons: armyCount(POWER.cannons),
+};
+
+// أدوات بناء نماذج بسيطة بالكود (الاتجاه الأمامي لكل نموذج هو +Z)
+function aXform(geo,x=0,y=0,z=0,rx=0,ry=0,rz=0,sx=1,sy=sx,sz=sx){
+  const m=new THREE.Matrix4().compose(V3(x,y,z),
+    new THREE.Quaternion().setFromEuler(new THREE.Euler(rx,ry,rz)), V3(sx,sy,sz));
+  geo.applyMatrix4(m); return geo;
+}
+const aBox=(w,h,d,...t)=>aXform(new THREE.BoxGeometry(w,h,d),...t);
+const aCyl=(rt,rb,h,seg=14,...t)=>aXform(new THREE.CylinderGeometry(rt,rb,h,seg),...t);
+const aSph=(r,...t)=>aXform(new THREE.SphereGeometry(r,14,10),...t);
+const aDome=(r,...t)=>aXform(
+  new THREE.SphereGeometry(r,16,10,0,Math.PI*2,0,Math.PI/2),...t);
+const armyMat=(color,rough=.78,metal=.08)=>new THREE.MeshStandardMaterial(
+  {color,roughness:rough,metalness:metal});
+const ARMY_MATS = {
+  body: armyMat(0xffffff,.72,.12),              // لونه بيتلوّن لكل وحدة
+  dark: armyMat(0x2e2a26,.9,.05),
+  teal: armyMat(0x0e7c86,.55,.15),
+  gold: armyMat(0xf7b733,.38,.45),
+  wood: armyMat(0x7a4a26,.9,0),
+  bronze: armyMat(0x4a4238,.6,.35),
+  skin: armyMat(0xd99a68,.85,0),
+  light: new THREE.MeshStandardMaterial({color:0xffe2a0,emissive:0xffb84d,
+    emissiveIntensity:2.2,roughness:.4}),
+};
+
+// دبابة: جسم وجنزير بعجلات وبرج وسبطانة وهوائي وقائد طالع من الفتحة
+const tankGeos = [
+  {mat:ARMY_MATS.body, palette:[0x6b8f3a,0x5d7f33,0x779a42,0x64863e], geo:mergeGeometries([
+    aBox(1.28,.42,2.35,0,.48,0),                          // الجسم
+    aBox(1.18,.34,.72,0,.42,1.24,-.48),                   // المقدمة المائلة
+    aBox(1.05,.18,1.55,0,.74,-.25),                       // السطح
+    aBox(1.08,.3,.42,0,.72,-1.06),                        // صندوق خلفي
+    aCyl(.46,.57,.4,18,0,.98,-.28,0,0,0,1,1,1.3),         // البرج
+    aBox(.36,.3,.3,0,1.0,.3),                             // قاعدة السبطانة
+    aCyl(.065,.088,1.55,12,0,1.02,.82,Math.PI/2),         // السبطانة
+    aBox(.09,.3,2.2,-.68,.56,0), aBox(.09,.3,2.2,.68,.56,0), // جوانب الجنزير
+  ])},
+  {mat:ARMY_MATS.dark, geo:mergeGeometries([
+    aBox(.37,.52,2.56,-.52,.3,0), aBox(.37,.52,2.56,.52,.3,0), // الجنزير
+    ...[-.92,-.46,0,.46,.92].flatMap(z=>[
+      aCyl(.2,.2,.4,14,-.52,.24,z,0,0,Math.PI/2),         // عجلات الجنزير
+      aCyl(.2,.2,.4,14,.52,.24,z,0,0,Math.PI/2)]),
+    aCyl(.11,.11,.3,12,0,1.02,1.52,Math.PI/2),            // فوهة السبطانة
+    aCyl(.016,.016,1.15,6,.38,1.68,-.74,0,0,-.18),        // الهوائي
+  ])},
+  {mat:ARMY_MATS.teal, geo:mergeGeometries([
+    aCyl(.575,.575,.11,18,0,.88,-.28,0,0,0,1,1,1.3),      // شريط البرج
+    aCyl(.25,.25,.09,16,-.16,1.21,-.36),                  // فتحة القائد
+  ])},
+  {mat:ARMY_MATS.gold, geo:mergeGeometries([
+    aCyl(.15,.15,.05,16,-.52,1.0,-.28,0,0,Math.PI/2),     // شعار ذهبي
+    aCyl(.15,.15,.05,16,.52,1.0,-.28,0,0,Math.PI/2),
+    aCyl(.1,.1,.14,12,0,1.02,1.28,Math.PI/2),             // حلقة السبطانة
+  ])},
+  {mat:ARMY_MATS.skin, geo:mergeGeometries([
+    aSph(.14,.2,1.34,-.34),                               // رأس القائد
+    aBox(.3,.26,.24,.2,1.16,-.34),                        // كتفا القائد
+  ])},
+  {mat:ARMY_MATS.light, geo:mergeGeometries([
+    aSph(.09,-.42,.63,1.3), aSph(.09,.42,.63,1.3),        // كشافات أمامية
+  ])},
+];
+
+// مدفع: سبطانة مائلة لفوق ودرع وعجلتين خشب ورجلين وصناديق ذخيرة
+const cannonGeos = [
+  {mat:ARMY_MATS.bronze, geo:mergeGeometries([
+    aBox(1.2,.82,.09,0,.78,.05,-.12),                     // الدرع
+    aCyl(.07,.105,1.9,14,0,.93,.84,Math.PI/2-.16),        // السبطانة
+    aCyl(.12,.12,.3,12,0,1.08,1.74,Math.PI/2-.16),        // الفوهة
+    aBox(.32,.36,.46,0,.8,-.2),                           // المؤخرة
+    aCyl(.06,.06,1.3,10,0,.44,-.05,0,0,Math.PI/2),        // المحور
+  ])},
+  {mat:ARMY_MATS.wood, geo:mergeGeometries([
+    aCyl(.44,.44,.13,20,-.58,.44,-.05,0,0,Math.PI/2),     // العجلتان
+    aCyl(.44,.44,.13,20,.58,.44,-.05,0,0,Math.PI/2),
+    ...[0,Math.PI/3,2*Math.PI/3].flatMap(a=>[
+      aBox(.16,.8,.09,-.58,.44,-.05,a), aBox(.16,.8,.09,.58,.44,-.05,a)]), // أضلع العجل
+    aBox(.15,.15,1.55,-.36,.34,-.82,-.36,.2),             // الرجلان الخلفيتان
+    aBox(.15,.15,1.55,.36,.34,-.82,-.36,-.2),
+    aBox(.56,.4,.56,.88,.2,-.78), aBox(.48,.34,.48,.84,.57,-.78), // صناديق ذخيرة
+  ])},
+  {mat:ARMY_MATS.teal, geo:mergeGeometries([
+    aCyl(.21,.21,.06,18,0,.82,.13,Math.PI/2-.12),         // شعار الدرع
+  ])},
+  {mat:ARMY_MATS.gold, geo:mergeGeometries([
+    aCyl(.11,.11,.07,14,0,.82,.17,Math.PI/2-.12),
+    aCyl(.13,.13,.18,12,-.58,.44,-.05,0,0,Math.PI/2),     // محاور العجل
+    aCyl(.13,.13,.18,12,.58,.44,-.05,0,0,Math.PI/2),
+    aCyl(.105,.105,.13,12,0,1.0,1.38,Math.PI/2-.16),      // حلقة السبطانة
+  ])},
+];
+
+// جندي: خوذة ذهبية وزي تركوازي وبندقية وشنطة ظهر
+const soldierGeos = [
+  {mat:ARMY_MATS.body, palette:[0x12a0ad,0x17b0a8,0x0e8f9e,0x1a9e8a],
+   geo:mergeGeometries([
+    aBox(.16,.48,.18,-.11,.3,.05,.16), aBox(.16,.48,.18,.11,.3,-.05,-.16), // الرجلان
+    aCyl(.2,.25,.54,12,0,.79,0,0,0,0,1.18,1,.78),         // الجذع
+    aBox(.13,.46,.15,-.31,.8,.1,-.72,0,.28),              // الذراعان ماسكين البندقية
+    aBox(.13,.46,.15,.31,.8,.1,-.72,0,-.28),
+    aSph(.13,-.28,1.0,0), aSph(.13,.28,1.0,0),            // الكتفان
+  ])},
+  {mat:ARMY_MATS.skin, geo:mergeGeometries([
+    aSph(.17,0,1.23,0),                                   // الرأس
+    aSph(.07,-.17,.7,.36), aSph(.07,.2,.78,.4),           // اليدان
+  ])},
+  {mat:ARMY_MATS.gold, geo:mergeGeometries([
+    aDome(.21,0,1.28,0,0,0,0,1,.78,1),                    // الخوذة
+    aCyl(.24,.26,.05,18,0,1.28,0),                        // حافة الخوذة
+    aCyl(.085,.085,.04,14,0,.9,.17,Math.PI/2),            // شعار الصدر
+  ])},
+  {mat:ARMY_MATS.teal, geo:mergeGeometries([
+    aBox(.06,.13,.34,0,1.46,0),                           // عرف الخوذة
+  ])},
+  {mat:ARMY_MATS.dark, geo:mergeGeometries([
+    aBox(.17,.1,.31,-.11,.05,.1), aBox(.17,.1,.31,.11,.05,0), // الحذاءان
+    aBox(.37,.45,.17,0,.83,-.23),                         // شنطة الظهر
+    aBox(.45,.1,.29,0,.55,0),                             // الحزام
+    aBox(.07,.1,1.02,.15,.82,.42,-.1,.22),                // جسم البندقية
+    aCyl(.026,.026,.52,8,.27,.9,.88,Math.PI/2-.1,.22),    // ماسورة البندقية
+    aCyl(.07,.07,.17,10,-.29,.58,-.12),                   // زمزمية
+  ])},
+];
+
+// توزيع الوحدات: دبابات على الطريق الدائري، مدافع فوق السور،
+// وجنود على السور وفي الميدان وعلى الشوارع وعند البوابة
+const angleGap=(a,b)=>Math.abs(Math.atan2(Math.sin(a-b),Math.cos(a-b)));
+function pickEven(slots,n){
+  if(n<=0) return [];
+  if(n>=slots.length) return slots.slice();
+  return Array.from({length:n},(_,i)=>slots[Math.floor((i+.5)*slots.length/n)]);
+}
+function allocate(total,weights){
+  const raw=weights.map(w=>total*w), out=raw.map(Math.floor);
+  let left=total-out.reduce((s,n)=>s+n,0);
+  const order=raw.map((v,i)=>[v-out[i],i]).sort((a,b)=>b[0]-a[0]);
+  for(let i=0;left>0;i=(i+1)%order.length){ out[order[i][1]]++; left--; }
+  return out;
+}
+const outYaw=a=>Math.PI/2-a;                              // وشّه لبرّه المدينة
+
+function tankUnits(count){
+  const units=[], rings=[[45,56],[33,42],[21,28]];
+  let left=count;
+  for(const [r,cap] of rings){
+    const n=Math.min(left,cap); if(n<=0) break;
+    for(let i=0;i<n;i++){
+      const angle=.35+i/n*Math.PI*2;
+      units.push({angle,r,y:BASE_Y-.01,phase:i*1.7});
+    }
+    left-=n;
+  }
+  for(let ring=0;left>0;ring++){                          // فائض برّه القناة
+    const r=72+ring*6, n=Math.min(left,Math.floor(2*Math.PI*r/6));
+    for(let i=0;i<n;i++) units.push({angle:i/n*Math.PI*2,r,y:.1,phase:i*1.3});
+    left-=n;
+  }
+  return units;
+}
+function cannonUnits(count){
+  const units=[], onWall=Math.min(count,32);
+  for(let i=0;i<onWall;i++){
+    const a=Math.PI/8+i/onWall*Math.PI*2;                 // بين الأبراج وبعيد عن البوابة
+    units.push({pos:polar(53.9,a,BASE_Y+4.45),yaw:outYaw(a),phase:i*2.1,out:polar(1,a)});
+  }
+  let left=count-onWall;
+  for(const r of [45,33,21]){
+    const n=Math.min(left,Math.floor(2*Math.PI*r/5)); if(n<=0) break;
+    for(let i=0;i<n;i++){
+      const a=.55+i/n*Math.PI*2;
+      units.push({pos:polar(r,a,BASE_Y+.03),yaw:outYaw(a),phase:i*1.9,out:polar(1,a)});
+    }
+    left-=n;
+  }
+  return units;
+}
+function soldierUnits(count){
+  const wall=[], plaza=[], roads=[], gate=[];
+  for(let i=0;i<160;i++){
+    const a=i/160*Math.PI*2;
+    if(angleGap(a,Math.PI/2)<.1) continue;                // سيب البوابة فاضية
+    if([0,1,2,3,4,5,6,7].some(k=>angleGap(a,k*Math.PI/4)<.05)) continue; // والأبراج
+    wall.push({pos:polar(53.55,a,BASE_Y+4.42),yaw:outYaw(a)});
+  }
+  for(const [r,n] of [[6.4,20],[7.8,28],[9.2,36]])
+    for(let i=0;i<n;i++){
+      const a=.2+i/n*Math.PI*2;
+      plaza.push({pos:polar(r,a,BASE_Y+.05),yaw:outYaw(a)});
+    }
+  for(let k=0;k<8;k++) for(let r=15;r<=48;r+=3.3) for(const side of [-.78,.78]){
+    const a=k*Math.PI/4, p=polar(r,a,BASE_Y+.04);
+    p.x+=-Math.sin(a)*side; p.z+=Math.cos(a)*side;
+    roads.push({pos:p,yaw:outYaw(a)});
+  }
+  for(const sx of [-2.9,2.9]) for(let z=43;z<=52;z+=1.8)
+    gate.push({pos:V3(sx,BASE_Y+.04,z),yaw:0});
+  const groups=[wall,plaza,roads,gate];
+  const baseTotal=groups.reduce((s,g)=>s+g.length,0);
+  let units=[];
+  if(count<=baseTotal){
+    const [nw,np,nr,ng]=allocate(count,[.4,.3,.2,.1]);
+    units=[...pickEven(wall,nw),...pickEven(plaza,np),
+           ...pickEven(roads,nr),...pickEven(gate,ng)];
+  }else{
+    units=groups.flat();
+    let left=count-baseTotal;
+    for(let ring=0;left>0;ring++){                        // فائض في تشكيلات برّه القناة
+      const r=72+ring*4, n=Math.min(left,Math.floor(2*Math.PI*r/2.2));
+      for(let i=0;i<n;i++){
+        const a=i/n*Math.PI*2;
+        units.push({pos:polar(r,a,.1),yaw:outYaw(a)+Math.PI});
+      }
+      left-=n;
+    }
+  }
+  units.forEach((u,i)=>u.phase=i*1.37);
+  return units;
+}
+
+function buildArmy(geos,units,scale){
+  const meshes=geos.map(({geo,mat,palette})=>{
+    const m=instanced(geo,mat,units.length);
+    if(palette) units.forEach((u,i)=>m.setColorAt(i,col.set(palette[i%palette.length])));
+    if(m.instanceColor) m.instanceColor.needsUpdate=true;
+    return m;
+  });
+  return {meshes,units,scale};
+}
+const tanks=buildArmy(tankGeos,tankUnits(ARMY.tanks),1.3);
+const cannons=buildArmy(cannonGeos,cannonUnits(ARMY.cannons),1.25);
+const soldiers=buildArmy(soldierGeos,soldierUnits(ARMY.soldiers),1.02);
+
+const armyPos=new THREE.Vector3(), armyQuat=new THREE.Quaternion(),
+      armyEuler=new THREE.Euler(), armyScale=new THREE.Vector3();
+function writeUnit(army,i,pos,yaw,pitch=0,roll=0){
+  armyQuat.setFromEuler(armyEuler.set(pitch,yaw,roll));
+  m4.compose(pos,armyQuat,armyScale.setScalar(army.scale));
+  for(const mesh of army.meshes) mesh.setMatrixAt(i,m4);
+}
+function updateArmy(t){
+  tanks.units.forEach((u,i)=>{                            // دورية بطيئة على الطريق الدائري
+    const a=u.angle+t*.0075;
+    armyPos.set(Math.cos(a)*u.r,u.y+Math.abs(Math.sin(t*6+u.phase))*.02,Math.sin(a)*u.r);
+    writeUnit(tanks,i,armyPos,-a,Math.sin(t*5+u.phase)*.008,Math.cos(t*4.4+u.phase)*.01);
+  });
+  cannons.units.forEach((u,i)=>{                          // ارتداد خفيف كل شوية
+    const recoil=Math.pow(Math.max(0,Math.sin(t*.55+u.phase)),14)*.13;
+    armyPos.copy(u.pos).addScaledVector(u.out,-recoil);
+    writeUnit(cannons,i,armyPos,u.yaw);
+  });
+  soldiers.units.forEach((u,i)=>{                         // وقفة حية: نطّة خفيفة ولفّة بسيطة
+    armyPos.copy(u.pos); armyPos.y+=Math.abs(Math.sin(t*3.1+u.phase))*.045;
+    writeUnit(soldiers,i,armyPos,u.yaw+Math.sin(t*1.5+u.phase)*.06);
+  });
+  for(const army of [tanks,cannons,soldiers])
+    for(const mesh of army.meshes) mesh.instanceMatrix.needsUpdate=true;
+}
+updateArmy(0);
+
+// لافتة الجيش فوق المدينة
+{
+  const tex=canvasTex(1400,170,(g)=>{
+    g.fillStyle='rgba(43,24,54,.92)';
+    g.beginPath(); g.roundRect(16,16,1368,138,69); g.fill();
+    g.lineWidth=6; g.strokeStyle='#f7b733'; g.stroke();
+    g.fillStyle='#ffd27a'; g.font='900 58px "Noto Kufi Arabic",sans-serif';
+    g.textAlign='center'; g.textBaseline='middle';
+    g.fillText(`⚔️ جيش المدينة: ${fmt(ARMY.soldiers)} جندي • ${fmt(ARMY.tanks)} دبابة • ${fmt(ARMY.cannons)} مدفع`,700,88);
+  });
+  const sp=new THREE.Sprite(new THREE.SpriteMaterial(
+    {map:tex,transparent:true,depthWrite:false}));
+  sp.scale.set(17,2.05,1); sp.position.set(0,BASE_Y+14.5,30);
+  scene.add(sp);
+}
+
 // ---------- المركب الصغير في القناة ----------
 const boat=new THREE.Group(); scene.add(boat);
 {
@@ -1019,6 +1303,7 @@ renderer.setAnimationLoop(()=>{
   dust.rotation.y=t*.012; dust.position.y=Math.sin(t*.5)*.35;
   glowPoints.material.opacity=.55+Math.sin(t*2.6)*.08;
   if(beacon && SUBS>=100) beacon.material.emissiveIntensity=2+Math.sin(t*3)*.7;
+  updateArmy(t);
   if(highlight.visible) highlight.children[0].scale.setScalar(1+Math.sin(t*4)*.1);
   if(camAnim){
     camAnim.t=Math.min(1,camAnim.t+.022);
