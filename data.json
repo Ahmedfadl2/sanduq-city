@@ -17,7 +17,7 @@
  },
  "previous_subscribers": 40,
  "storm_nights_left": 6,
- "subscribers": 51,
+ "subscribers": 54,
  "rival_city": {
   "houses": 100000,
   "soldiers": 500000,
@@ -25,15 +25,15 @@
   "army_power": 1000000
  },
  "our_power": {
-  "houses": 51,
-  "soldiers": 54,
+  "houses": 54,
+  "soldiers": 63,
   "tanks": 13,
   "cannons": 4,
   "sources": {
-   "houses": "subscribers, YouTube Studio check 2026-12-21 21:37-21:41 Cairo: 51 (+1)",
-   "soldiers": "likes on city episodes 1-7, YouTube Studio analytics 2026-12-21 21:37-21:41 check: 12+2+9+8+1+20+2",
-   "tanks": "13 documented comment names, no new commenters 2026-12-21 21:37-21:41 check",
-   "cannons": "shares on city episodes 1-7, YouTube Studio analytics 2026-12-21 21:37-21:41 check: 2+0+0+1+0+1+0"
+   "houses": "subscribers, YouTube Studio check 2026-12-21 22:41 Cairo: 54 (+3 since 51 at 21:41)",
+   "soldiers": "likes on city episodes 1-7, YouTube Studio analytics 2026-12-21 22:38-22:41 check: 12+2+9+8+1+20+11",
+   "tanks": "13 documented published comment names, no new published commenters 2026-12-21 22:41 check (2 held-for-review comments not counted until published)",
+   "cannons": "shares on city episodes 1-7, YouTube Studio analytics 2026-12-21 22:38-22:41 check: 2+0+0+1+0+1+0"
   }
  },
  "rules": {
