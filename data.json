@@ -13,11 +13,13 @@
   "21": "كريم",
   "22": "امير",
   "23": "شهد",
-  "24": "-ninjatv1301"
+  "24": "-ninjatv1301",
+  "25": "@FATMi9855",
+  "26": "@Ahmedyamal10"
  },
- "previous_subscribers": 40,
+ "previous_subscribers": 54,
  "storm_nights_left": 6,
- "subscribers": 54,
+ "subscribers": 57,
  "rival_city": {
   "houses": 100000,
   "soldiers": 500000,
@@ -25,15 +27,15 @@
   "army_power": 1000000
  },
  "our_power": {
-  "houses": 54,
-  "soldiers": 63,
-  "tanks": 13,
+  "houses": 57,
+  "soldiers": 69,
+  "tanks": 15,
   "cannons": 4,
   "sources": {
-   "houses": "subscribers, YouTube Studio check 2026-12-21 22:41 Cairo: 54 (+3 since 51 at 21:41)",
-   "soldiers": "likes on city episodes 1-7, YouTube Studio analytics 2026-12-21 22:38-22:41 check: 12+2+9+8+1+20+11",
-   "tanks": "13 documented published comment names, no new published commenters 2026-12-21 22:41 check (2 held-for-review comments not counted until published)",
-   "cannons": "shares on city episodes 1-7, YouTube Studio analytics 2026-12-21 22:38-22:41 check: 2+0+0+1+0+1+0"
+   "houses": "subscribers, YouTube Studio check 2026-12-21 23:37-23:43 Cairo: 57 (+3 since 54 at 22:41)",
+   "soldiers": "likes on city episodes 1-7, YouTube Studio analytics 2026-12-21 23:37-23:43 check: 12+2+8+8+1+20+18",
+   "tanks": "15 documented published comment names, new @FATMi9855 and @Ahmedyamal10 on episode 7, 2026-12-21 23:43 check (2 held-for-review comments not counted)",
+   "cannons": "shares on city episodes 1-7, YouTube Studio analytics 2026-12-21 23:37-23:43 check: 2+0+0+1+0+1+0"
   }
  },
  "rules": {
