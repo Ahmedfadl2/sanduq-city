@@ -23,9 +23,9 @@
   "31": "خالد",
   "32": "علي"
  },
- "previous_subscribers": 61,
+ "previous_subscribers": 63,
  "storm_nights_left": 6,
- "subscribers": 63,
+ "subscribers": 65,
  "rival_city": {
   "houses": 100000,
   "soldiers": 500000,
@@ -33,15 +33,15 @@
   "army_power": 1000000
  },
  "our_power": {
-  "houses": 63,
-  "soldiers": 90,
+  "houses": 65,
+  "soldiers": 98,
   "tanks": 21,
   "cannons": 5,
   "sources": {
-   "houses": "subscribers, YouTube Studio check 2026-12-22 13:10-13:12 Cairo: 63 (was 61)",
-   "soldiers": "likes on city episodes 1-7, YouTube Studio analytics 2026-12-22 13:10-13:12 Cairo check: 14+4+11+12+3+25+21",
-   "tanks": "21 documented published comment names, no new published commenter 2026-12-22 13:10-13:12 check (2 held-for-review comments not counted: @OmerKhalid-k7h and @MohamedAlhasi-t5b)",
-   "cannons": "shares on city episodes 1-7, YouTube Studio analytics 2026-12-22 13:10-13:12 Cairo check: 2+0+0+2+0+1+0"
+   "houses": "subscribers, YouTube Studio check 2026-12-22 14:36-14:42 Cairo: 65 (was 63)",
+   "soldiers": "likes on city episodes 1-7, YouTube Studio analytics 2026-12-22 14:36-14:42 Cairo check: 14+4+11+12+11+25+21",
+   "tanks": "21 documented published comment names, no new published commenter 2026-12-22 14:36-14:42 check (2 held-for-review comments not counted: @OmerKhalid-k7h and @MohamedAlhasi-t5b)",
+   "cannons": "shares on city episodes 1-7, YouTube Studio analytics 2026-12-22 14:36-14:42 Cairo check: 2+0+0+2+0+1+0"
   }
  },
  "rules": {
