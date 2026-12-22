@@ -34,14 +34,14 @@
  },
  "our_power": {
   "houses": 72,
-  "soldiers": 97,
+  "soldiers": 98,
   "tanks": 21,
   "cannons": 5,
   "sources": {
-   "houses": "subscribers, YouTube Studio check 2026-12-22 19:49-19:56 Cairo: 72 (unchanged)",
-   "soldiers": "likes on city episodes 1-8, video pages 2026-12-22 19:49-19:56 Cairo check: 14+4+11+12+3+25+21+7=97 (was 95)",
-   "tanks": "21 documented published comment names, no new published commenter 2026-12-22 19:49-19:56 check; 2 held-for-review comments not counted: @OmerKhalid-k7h and @MohamedAlhasi-t5b",
-   "cannons": "shares on city episodes 1-8, YouTube Studio analytics 2026-12-22 19:55 Cairo check: 2+0+0+2+0+1+0+0=5 (unchanged)"
+   "houses": "subscribers, YouTube Studio check 2026-12-22 23:46-23:49 Cairo: 72 (unchanged)",
+   "soldiers": "likes on city episodes 1-8, YouTube Studio analytics 2026-12-22 23:46-23:49 Cairo check: 14+4+11+12+3+25+21+8=98 (was 97)",
+   "tanks": "21 documented published comment names, no new published commenter 2026-12-22 23:46-23:49 check; 2 held-for-review comments not counted: @OmerKhalid-k7h and @MohamedAlhasi-t5b",
+   "cannons": "shares on city episodes 1-8, YouTube Studio analytics 2026-12-22 23:46-23:49 Cairo check: 2+0+0+2+0+1+0+0=5 (unchanged)"
   }
  },
  "rules": {
