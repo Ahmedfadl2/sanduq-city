@@ -23,9 +23,9 @@
   "31": "خالد",
   "32": "علي"
  },
- "previous_subscribers": 57,
+ "previous_subscribers": 58,
  "storm_nights_left": 6,
- "subscribers": 58,
+ "subscribers": 61,
  "rival_city": {
   "houses": 100000,
   "soldiers": 500000,
@@ -33,15 +33,15 @@
   "army_power": 1000000
  },
  "our_power": {
-  "houses": 58,
-  "soldiers": 88,
+  "houses": 61,
+  "soldiers": 89,
   "tanks": 21,
-  "cannons": 4,
+  "cannons": 5,
   "sources": {
-   "houses": "subscribers, YouTube Studio check 2026-12-22 08:36-08:52 Cairo: 58 (unchanged)",
-   "soldiers": "likes on city episodes 1-7, YouTube Studio analytics 2026-12-22 08:36-08:52 Cairo check: 14+4+11+11+3+24+21",
-   "tanks": "21 documented published comment names, new خالد (@SalySaly-q4c) and علي (@HishamAlkhartabil) on city episode 4, 2026-12-22 08:36-08:52 check (2 held-for-review comments not counted; جوليا عوض already documented)",
-   "cannons": "shares on city episodes 1-7, YouTube Studio analytics 2026-12-22 08:36-08:52 Cairo check: 2+0+0+1+0+1+0"
+   "houses": "subscribers, YouTube Studio check 2026-12-22 09:37-09:50 Cairo: 61 (was 58)",
+   "soldiers": "likes on city episodes 1-7, YouTube Studio analytics 2026-12-22 09:37-09:50 Cairo check: 14+4+11+12+3+24+21",
+   "tanks": "21 documented published comment names, no new published commenter 2026-12-22 09:37-09:50 check (2 held-for-review comments not counted, incl. عمر خالد @OmerKhalid-k7h on episode 7)",
+   "cannons": "shares on city episodes 1-7, YouTube Studio analytics 2026-12-22 09:37-09:50 Cairo check: 2+0+0+2+0+1+0"
   }
  },
  "rules": {
