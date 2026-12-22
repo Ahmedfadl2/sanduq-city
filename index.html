@@ -12,14 +12,16 @@
   body{font-family:'Noto Kufi Arabic',sans-serif;overflow:hidden;background:#3b2a63;color:#fff}
   #scene{position:fixed;inset:0}
   #scene canvas{display:block}
-  .panel{position:fixed;z-index:10;background:rgba(43,24,54,.88);color:#fff;border:1px solid rgba(247,183,51,.35);
-    border-radius:18px;padding:14px 20px;box-shadow:0 8px 30px rgba(20,5,30,.45);backdrop-filter:blur(5px)}
+  .panel{position:fixed;z-index:10;color:#fff;border:1px solid rgba(247,183,51,.45);
+    background:linear-gradient(160deg,rgba(58,30,72,.92),rgba(34,18,48,.9));
+    border-radius:18px;padding:14px 20px;box-shadow:0 10px 34px rgba(20,5,30,.5),inset 0 1px 0 rgba(255,210,122,.25);
+    backdrop-filter:blur(7px)}
   #head{top:14px;right:14px;left:14px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
   #head h1{font-size:clamp(20px,4.5vw,34px);font-weight:900;color:#f7b733;text-shadow:0 2px 12px rgba(255,140,60,.45)}
   #head p{font-size:clamp(12px,2.6vw,16px);opacity:.94}
   #counter{font-size:clamp(16px,3.6vw,24px);font-weight:900;background:linear-gradient(180deg,#ffc94d,#f39c2c);color:#3a1c10;
     border-radius:999px;padding:6px 18px;white-space:nowrap;box-shadow:0 4px 16px rgba(243,156,44,.5)}
-  #side{top:150px;right:14px;width:min(300px,78vw)}
+  #side{top:172px;right:14px;width:min(300px,78vw)}
   #side h2{font-size:17px;color:#f7b733;margin-bottom:8px}
   .mile{display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px dashed rgba(255,255,255,.25);font-size:14px}
   .mile.done{color:#8ef0b3;font-weight:700}
@@ -32,7 +34,7 @@
   #search button{border:0;border-radius:10px;padding:9px 14px;background:#0e9594;color:#fff;
     font-family:inherit;font-weight:700;cursor:pointer}
   #search button:hover{background:#12b5b4}
-  #versus{top:150px;left:14px;width:min(330px,82vw)}
+  #versus{top:172px;left:14px;width:min(330px,82vw)}
   #versus h2{font-size:17px;color:#f7b733;margin-bottom:8px;text-align:center}
   .vs-row{display:flex;justify-content:space-between;gap:8px;padding:5px 0;border-bottom:1px dashed rgba(255,255,255,.25);font-size:13px}
   .vs-row b{color:#ffd27a;white-space:nowrap}
@@ -47,7 +49,17 @@
     background:rgba(43,24,54,.7);border-radius:999px;padding:6px 14px}
   footer{position:fixed;bottom:0;right:0;left:0;z-index:10;text-align:center;padding:8px;
     font-size:13px;font-weight:700;color:#fff;background:rgba(43,24,54,.78)}
-  @media(max-width:640px){#versus{top:132px;width:min(250px,72vw);padding:10px 14px}.vs-row{font-size:11px}#rules{font-size:11px;line-height:1.7}
+  #nav{position:fixed;z-index:11;top:126px;right:50%;transform:translateX(50%);display:flex;gap:6px;
+    flex-wrap:wrap;justify-content:center;width:max-content;max-width:96vw}
+  #nav button{border:1px solid rgba(247,183,51,.5);border-radius:999px;padding:7px 15px;cursor:pointer;
+    font-family:inherit;font-weight:900;font-size:13px;color:#ffd27a;
+    background:linear-gradient(160deg,rgba(58,30,72,.92),rgba(34,18,48,.9));
+    box-shadow:0 4px 14px rgba(20,5,30,.45);transition:transform .15s,background .15s}
+  #nav button:hover{background:linear-gradient(160deg,#8a5a10,#6e4510);color:#fff;transform:translateY(-1px)}
+  #nav button.on{background:linear-gradient(180deg,#ffc94d,#f39c2c);color:#3a1c10}
+  body.panels-off #side,body.panels-off #versus{display:none}
+  @media(max-width:900px){#nav{top:auto;bottom:196px}}
+  @media(max-width:640px){#nav{bottom:238px}#nav button{font-size:11px;padding:6px 10px}#versus{top:132px;width:min(250px,72vw);padding:10px 14px}.vs-row{font-size:11px}#rules{font-size:11px;line-height:1.7}
     #side{top:auto;bottom:212px;width:min(250px,72vw);padding:10px 14px}
     .mile{font-size:12px;padding:3px 0}#storm{font-size:13px}#hint{display:none}}
 </style>
@@ -85,6 +97,15 @@
   <div id="rules">🏠 الاشتراك = بيت<br>🪖 اللايك = جندي يحمي المدينة<br>💬 التعليق = اسمك على بيتك + دبابة<br>📤 المشاركة = مدفع<br>⚔️ جيشنا ظاهر حوالين السور وفي الميدان</div>
 </aside>
 
+<nav id="nav" aria-label="التنقل في المدينة">
+  <button data-view="overview" class="on">🌇 نظرة عامة</button>
+  <button data-view="plaza">🏰 الميدان وبرج النور</button>
+  <button data-view="gate">⚔️ البوابة والجيش</button>
+  <button data-view="castle">👑 القلعة</button>
+  <button data-view="market">🛍️ السوق</button>
+  <button id="togglePanels">👁️ إخفاء اللوحات</button>
+</nav>
+
 <div class="panel" id="houseInfo"></div>
 
 <div class="panel" id="cta">
@@ -92,7 +113,7 @@
   <a href="https://www.youtube.com/@sanduqalajaib?sub_confirmation=1" target="_blank" rel="noopener">اشترك في صندوق العجائب 📦</a>
 </div>
 
-<div id="hint">اسحب للتدوير • قرّب بالعجلة • اضغط على أي بيت</div>
+<div id="hint">اسحب للتدوير • قرّب بالعجلة • اضغط على أي بيت • دبل كليك للتركيز • أزرار 1-5 للتنقل</div>
 <footer>مدينة صندوق العجائب © 2026 Ahmed Fadl — جميع الحقوق محفوظة</footer>
 
 <script type="module">
@@ -227,13 +248,14 @@ function labelSprite(text, scale=1, locked=false){
 }
 
 // ---------- المشهد والإضاءة ----------
-const renderer = new THREE.WebGLRenderer({antialias:true});
-renderer.setPixelRatio(Math.min(devicePixelRatio,2));
+const renderer = new THREE.WebGLRenderer({antialias:true,powerPreference:'high-performance'});
+let pixelCap = Math.min(devicePixelRatio,2);
+renderer.setPixelRatio(pixelCap);
 renderer.setSize(innerWidth,innerHeight);
 renderer.shadowMap.enabled = true;
 renderer.shadowMap.type = THREE.PCFSoftShadowMap;
 renderer.toneMapping = THREE.ACESFilmicToneMapping;
-renderer.toneMappingExposure = 1.15;
+renderer.toneMappingExposure = 1.22;
 renderer.outputColorSpace = THREE.SRGBColorSpace;
 document.getElementById('scene').appendChild(renderer.domElement);
 
@@ -247,7 +269,8 @@ controls.target.set(0,5,0);
 controls.enableDamping = true; controls.dampingFactor = .06;
 controls.minDistance = 26; controls.maxDistance = 240;
 controls.maxPolarAngle = Math.PI*0.485; controls.minPolarAngle = .12;
-controls.enablePan = false;
+controls.enablePan = true; controls.screenSpacePanning = false;
+controls.rotateSpeed = .75; controls.zoomSpeed = .9; controls.panSpeed = .8;
 controls.autoRotate = true; controls.autoRotateSpeed = .45;   // دوران جوي بطيء
 let resumeTimer = null;
 controls.addEventListener('start', ()=>{ controls.autoRotate=false; clearTimeout(resumeTimer); });
@@ -276,13 +299,15 @@ const sky = new THREE.Mesh(new THREE.SphereGeometry(720, 32, 18),
       }`}));
 scene.add(sky);
 
-scene.add(new THREE.HemisphereLight(0x8a6bb8, 0xc97a44, .85));
-scene.add(new THREE.AmbientLight(0xffcf9e, .3));
+scene.add(new THREE.HemisphereLight(0x9a7cc8, 0xc97a44, .95));
+scene.add(new THREE.AmbientLight(0xffcf9e, .32));
+const rimLight = new THREE.DirectionalLight(0x3fd8d0, .85);   // إضاءة حافة تركوازية
+rimLight.position.set(90, 42, 70); scene.add(rimLight);
 const sun = new THREE.DirectionalLight(0xffb066, 2.8);
 sun.position.copy(SUN_POS); sun.castShadow = true;
 sun.shadow.mapSize.set(2048,2048);
 Object.assign(sun.shadow.camera, {left:-78,right:78,top:78,bottom:-78,near:10,far:300});
-sun.shadow.bias = -0.0006; sun.shadow.normalBias = .35;
+sun.shadow.bias = -0.0006; sun.shadow.normalBias = .35; sun.shadow.radius = 4;
 scene.add(sun);
 const plazaLight = new THREE.PointLight(0xffc46b, 160, 40, 1.8);
 plazaLight.position.set(0, 9, 0); scene.add(plazaLight);
@@ -479,6 +504,7 @@ const quatYaw = yaw=>new THREE.Quaternion().setFromEuler(new THREE.Euler(0,yaw,0
 function instanced(geo, mat, count, shadow=true){
   const m = new THREE.InstancedMesh(geo, mat, Math.max(count,1));
   m.count = count; m.castShadow = shadow; m.receiveShadow = shadow;
+  m.frustumCulled = false;
   scene.add(m); return m;
 }
 const houseMatrix = (p,y=BASE_Y)=>m4.compose(V3(p.x,y,p.z), quatYaw(p.yaw), V3(1,1,1)).clone();
@@ -603,6 +629,67 @@ ghostDomed.forEach((p,i)=>{
   m4.compose(V3(p.x,BASE_Y+p.h+.06,p.z), quatYaw(p.yaw), V3(dia,dia*1.56,dia));
   ghostDomes.setMatrixAt(i,m4);
 });
+// زخارف البيوت: شريط ذهبي/تركوازي، مظلة فوق الباب، ملحق جانبي،
+// مدخنة أو كرات زينة على أركان السطح، وأحواض ورد تحت الشبابيك
+{
+  const bandGeo = new THREE.BoxGeometry(1.05,.09,1.05);
+  const bands = instanced(bandGeo, sandMat(0xffffff,.45), built.length);
+  built.forEach((p,i)=>{
+    m4.compose(V3(p.x,BASE_Y+p.h-.16,p.z), quatYaw(p.yaw), V3(p.w,1,p.d));
+    bands.setMatrixAt(i,m4);
+    bands.setColorAt(i, col.set(i%3 ? 0xf7b733 : 0x14a0a0));
+  });
+  const awnGeo = new THREE.BoxGeometry(.78,.05,.52);
+  const awnings = instanced(awnGeo,
+    new THREE.MeshStandardMaterial({map:stripeTex,roughness:.8}), built.length);
+  built.forEach((p,i)=>{
+    const local = m4b.compose(V3(0,1.18,p.d/2+.24),
+      new THREE.Quaternion().setFromEuler(new THREE.Euler(.55,0,0)), V3(1,1,1)).clone();
+    awnings.setMatrixAt(i, houseMatrix(p).multiply(local));
+    awnings.setColorAt(i, col.set(pick([0xe4572e,0x14a0a0,0xc93b6e,0xf2a007,0x3f8f4f])));
+  });
+  const annex = built.filter(()=>rng()<.45);
+  const annexes = instanced(bodyGeo,
+    new THREE.MeshStandardMaterial({map:stoneTex,roughness:.92}), annex.length);
+  const annexRoofs = instanced(roofGeo, sandMat(0xffffff), annex.length);
+  annex.forEach((p,i)=>{
+    const side = rng()<.5?-1:1, aw=p.w*.52, ah=p.h*.58, ad=p.d*.72;
+    const off = V3(side*(p.w/2+aw/2-.06),0,rr(-.2,.2)).applyQuaternion(quatYaw(p.yaw));
+    m4.compose(V3(p.x+off.x,BASE_Y,p.z+off.z), quatYaw(p.yaw), V3(aw,ah,ad));
+    annexes.setMatrixAt(i,m4); annexes.setColorAt(i, col.set(p.tone));
+    m4.compose(V3(p.x+off.x,BASE_Y+ah,p.z+off.z), quatYaw(p.yaw), V3(aw,1,ad));
+    annexRoofs.setMatrixAt(i,m4);
+    annexRoofs.setColorAt(i, col.set(p.tone).multiplyScalar(.82));
+  });
+  const flatBuilt = built.filter(p=>!p.dome);
+  const chimneys = instanced(new THREE.BoxGeometry(.24,.55,.24),
+    sandMat(0xb57e42), flatBuilt.length);
+  const cornerBalls = instanced(new THREE.SphereGeometry(.085,10,8),
+    new THREE.MeshStandardMaterial({color:0xf7b733,roughness:.3,metalness:.5,
+      emissive:0x8a5a10,emissiveIntensity:.45}), flatBuilt.length*4);
+  flatBuilt.forEach((p,i)=>{
+    const local = m4b.compose(V3(p.w*.3,p.h+.32,-p.d*.28), quatYaw(0), V3(1,1,1)).clone();
+    chimneys.setMatrixAt(i, houseMatrix(p).multiply(local));
+    [[-.5,-.5],[.5,-.5],[-.5,.5],[.5,.5]].forEach(([sx,sz],k)=>{
+      const cl = m4b.compose(V3(sx*p.w,p.h+.34,sz*p.d), quatYaw(0), V3(1,1,1)).clone();
+      cornerBalls.setMatrixAt(i*4+k, houseMatrix(p).multiply(cl));
+    });
+  });
+  const planters = instanced(new THREE.BoxGeometry(.44,.14,.18),
+    sandMat(0x0e7c86,.7), built.length);
+  const flowers = instanced(new THREE.SphereGeometry(.09,8,7),
+    sandMat(0xffffff,.6), built.length*3);
+  built.forEach((p,i)=>{
+    const y = (p.h>2.75 ? p.h*.55 : p.h*.62) - .36;
+    const local = m4b.compose(V3(0,y,p.d/2+.1), quatYaw(0), V3(1,1,1)).clone();
+    planters.setMatrixAt(i, houseMatrix(p).multiply(local));
+    for(let k=0;k<3;k++){
+      const fl = m4b.compose(V3(-.14+k*.14,y+.11,p.d/2+.1), quatYaw(0), V3(1,1,1)).clone();
+      flowers.setMatrixAt(i*3+k, houseMatrix(p).multiply(fl));
+      flowers.setColorAt(i*3+k, col.set(pick([0xe4572e,0xc93b6e,0xf7d154,0xff8fab])));
+    }
+  });
+}
 // أسماء أصحاب البيوت
 for(const [num,name] of Object.entries(NAMES)){
   const i=(+num)-1; if(i<0||i>=SUBS) continue;
@@ -944,6 +1031,14 @@ const tankGeos = [
   {mat:ARMY_MATS.light, geo:mergeGeometries([
     aSph(.09,-.42,.63,1.3), aSph(.09,.42,.63,1.3),        // كشافات أمامية
   ])},
+  {mat:ARMY_MATS.teal, geo:mergeGeometries([
+    aBox(.03,.42,.62,-.44,1.62,-.78),                     // علم الدبابة
+  ])},
+  {mat:ARMY_MATS.gold, geo:mergeGeometries([
+    aCyl(.02,.02,.85,6,-.44,1.55,-.78),                   // سارية العلم
+    aSph(.07,-.44,2.0,-.78),
+    aBox(.03,.13,.62,-.44,1.62,-.78),                     // شريط العلم الذهبي
+  ])},
 ];
 
 // مدفع: سبطانة مائلة لفوق ودرع وعجلتين خشب ورجلين وصناديق ذخيرة
@@ -967,7 +1062,13 @@ const cannonGeos = [
   {mat:ARMY_MATS.teal, geo:mergeGeometries([
     aCyl(.21,.21,.06,18,0,.82,.13,Math.PI/2-.12),         // شعار الدرع
   ])},
+  {mat:ARMY_MATS.dark, geo:mergeGeometries([
+    aSph(.17,-.95,.17,-.55), aSph(.17,-.62,.17,-.72),     // كومة قذائف
+    aSph(.17,-.79,.44,-.63),
+    aBox(.03,.4,.58,-.62,1.5,-.3),                        // علم المدفع
+  ])},
   {mat:ARMY_MATS.gold, geo:mergeGeometries([
+    aCyl(.02,.02,.8,6,-.62,1.42,-.3), aSph(.06,-.62,1.85,-.3),
     aCyl(.11,.11,.07,14,0,.82,.17,Math.PI/2-.12),
     aCyl(.13,.13,.18,12,-.58,.44,-.05,0,0,Math.PI/2),     // محاور العجل
     aCyl(.13,.13,.18,12,.58,.44,-.05,0,0,Math.PI/2),
@@ -996,6 +1097,12 @@ const soldierGeos = [
   ])},
   {mat:ARMY_MATS.teal, geo:mergeGeometries([
     aBox(.06,.13,.34,0,1.46,0),                           // عرف الخوذة
+    aBox(.4,.58,.07,-.42,.82,.3,0,.5),                    // درع الجندي
+    aBox(.44,.72,.05,0,.72,-.34,.12),                     // عباءة خلفية
+  ])},
+  {mat:ARMY_MATS.gold, geo:mergeGeometries([
+    aCyl(.1,.1,.05,14,-.42,.9,.36,Math.PI/2,.5),          // شعار الدرع
+    aBox(.42,.07,.08,-.42,1.13,.3,0,.5),                  // حافة الدرع
   ])},
   {mat:ARMY_MATS.dark, geo:mergeGeometries([
     aBox(.17,.1,.31,-.11,.05,.1), aBox(.17,.1,.31,.11,.05,0), // الحذاءان
@@ -1158,6 +1265,51 @@ updateArmy(0);
   scene.add(sp);
 }
 
+// جبال بنفسجية بعيدة ورايات على السور وزخارف ذهبية على الشوارع والميدان
+{
+  const peaks = instanced(new THREE.ConeGeometry(1,1,7),
+    new THREE.MeshStandardMaterial({color:0x6e4460,roughness:1,flatShading:true,fog:false}), 26, false);
+  for(let i=0;i<26;i++){
+    const a=i/26*Math.PI*2+rr(-.06,.06), r=rr(245,330), h=rr(26,58), w=rr(38,72);
+    m4.compose(polar(r,a,h/2-4), quatYaw(rng()*Math.PI), V3(w,h,w));
+    peaks.setMatrixAt(i,m4);
+    peaks.setColorAt(i, col.set(pick([0x6e4460,0x7d4a58,0x5d3a63,0x8a5560])));
+  }
+  const caps = instanced(new THREE.ConeGeometry(1,1,7),
+    new THREE.MeshStandardMaterial({color:0xffd9b0,roughness:.9,flatShading:true,
+      emissive:0x8a4a30,emissiveIntensity:.35,fog:false}), 26, false);
+  for(let i=0;i<26;i++){                                  // قمم مضيئة بنور الغروب
+    peaks.getMatrixAt(i,m4);
+    const pos=V3().setFromMatrixPosition(m4), scl=V3().setFromMatrixScale(m4);
+    m4.compose(V3(pos.x,pos.y+scl.y*.36,pos.z), quatYaw(0), V3(scl.x*.34,scl.y*.3,scl.z*.34));
+    caps.setMatrixAt(i,m4);
+  }
+  for(let k=0;k<8;k++){                                   // رايات الشعار على السور
+    const a=k*Math.PI/4+Math.PI/8;
+    const banner=new THREE.Mesh(new THREE.PlaneGeometry(2.1,2.7),
+      new THREE.MeshStandardMaterial({map:emblemTex,roughness:.8,side:THREE.DoubleSide}));
+    banner.position.copy(polar(54.75,a,BASE_Y+2.5));
+    banner.rotation.y=Math.atan2(Math.cos(a),Math.sin(a));
+    scene.add(banner);
+  }
+  const studs=[];                                         // مسامير ذهبية على حواف الشوارع
+  for(const r of [20,22,32,34,44,46]){
+    const n=Math.floor(2*Math.PI*r/2.6);
+    for(let i=0;i<n;i++) studs.push(polar(r,i/n*Math.PI*2,BASE_Y+.09));
+  }
+  const studMesh=instanced(new THREE.SphereGeometry(.09,8,7),
+    new THREE.MeshStandardMaterial({color:0xf7b733,roughness:.35,metalness:.4,
+      emissive:0x8a5a10,emissiveIntensity:.55}), studs.length, false);
+  studs.forEach((s,i)=>{ m4.compose(s,quatYaw(0),V3(1,1,1)); studMesh.setMatrixAt(i,m4); });
+  for(let k=0;k<16;k++){                                  // أشعة فسيفساء الميدان
+    const spoke=new THREE.Mesh(new THREE.BoxGeometry(.34,.05,8.6),
+      sandMat(k%2?0xf7b733:0x0e9594,.6));
+    const a=k/16*Math.PI*2;
+    spoke.position.copy(polar(6.1,a,BASE_Y+.07));
+    spoke.rotation.y=-a+Math.PI/2; spoke.receiveShadow=true; scene.add(spoke);
+  }
+}
+
 // ---------- المركب الصغير في القناة ----------
 const boat=new THREE.Group(); scene.add(boat);
 {
@@ -1219,6 +1371,18 @@ const dust=(()=>{
   scene.add(pts); return pts;
 })();
 
+const birds=new THREE.Group(); scene.add(birds);
+for(let i=0;i<14;i++){
+  const b=new THREE.Group();
+  const mat=new THREE.MeshBasicMaterial({color:0x3a2438,side:THREE.DoubleSide});
+  for(const s of [-1,1]){
+    const wing=new THREE.Mesh(new THREE.PlaneGeometry(1.15,.3),mat);
+    wing.position.x=s*.55; wing.rotation.z=s*.5; b.add(wing);
+  }
+  b.userData={r:rr(52,86),h:rr(30,46),a:rng()*Math.PI*2,sp:rr(.02,.045)};
+  birds.add(b);
+}
+
 // ---------- الضغط على بيت والبحث ----------
 const info=document.getElementById('houseInfo');
 const highlight=new THREE.Group(); highlight.visible=false; scene.add(highlight);
@@ -1232,15 +1396,40 @@ const highlight=new THREE.Group(); highlight.visible=false; scene.add(highlight)
   beam.position.y=3.5; highlight.add(beam);
 }
 let camAnim=null;
+function flyTo(camPos,target){
+  camAnim={t:0,fromT:controls.target.clone(),toT:target.clone(),
+           fromC:camera.position.clone(),toC:camPos.clone()};
+  controls.autoRotate=false; clearTimeout(resumeTimer);
+  resumeTimer=setTimeout(()=>controls.autoRotate=true,8000);
+}
+const VIEWS={
+  overview:[V3(76,58,98),V3(0,5,0)],
+  plaza:[V3(24,17,34),V3(0,10,0)],
+  gate:[V3(15,9,86),V3(0,4,42)],
+  castle:[V3(-26,20,-8),V3(0,9,-41)],
+  market:[V3(MARKET_POS.x+17,14,MARKET_POS.z+20),V3(MARKET_POS.x,3,MARKET_POS.z)],
+};
+const navBtns=[...document.querySelectorAll('#nav button[data-view]')];
+function goView(name){
+  const v=VIEWS[name]; if(!v) return;
+  flyTo(v[0],v[1]);
+  navBtns.forEach(b=>b.classList.toggle('on',b.dataset.view===name));
+}
+navBtns.forEach(b=>b.onclick=()=>goView(b.dataset.view));
+document.getElementById('togglePanels').onclick=e=>{
+  const off=document.body.classList.toggle('panels-off');
+  e.currentTarget.textContent=off?'👁️ إظهار اللوحات':'👁️ إخفاء اللوحات';
+};
+addEventListener('keydown',e=>{
+  const names=['overview','plaza','gate','castle','market'];
+  if(e.key>='1'&&e.key<='5') goView(names[+e.key-1]);
+});
 function focusOn(p){
   const target=V3(p.x,BASE_Y+p.h*.6,p.z);
   const out=V3(p.x,0,p.z).normalize();
   if(out.lengthSq()<.01) out.set(0,0,1);
   const camPos=target.clone().add(out.multiplyScalar(17)).add(V3(0,11,0));
-  camAnim={t:0,fromT:controls.target.clone(),toT:target,
-           fromC:camera.position.clone(),toC:camPos};
-  controls.autoRotate=false; clearTimeout(resumeTimer);
-  resumeTimer=setTimeout(()=>controls.autoRotate=true,7000);
+  flyTo(camPos,target);
 }
 function showHouse(i, focus=false){
   if(i<0||i>=TOTAL){
@@ -1273,6 +1462,18 @@ renderer.domElement.addEventListener('click',e=>{
         : hit.instanceId;
   showHouse(i);
 });
+renderer.domElement.addEventListener('dblclick',e=>{
+  ptr.set(e.clientX/innerWidth*2-1,-(e.clientY/innerHeight)*2+1);
+  ray.setFromCamera(ptr,camera);
+  const hit=ray.intersectObjects([bodies,domes,ghostHit,ghostDomes])[0];
+  if(hit && hit.instanceId!==undefined){
+    const i=(hit.object===ghostHit) ? SUBS+hit.instanceId
+          : (hit.object===ghostDomes) ? SUBS+ghosts.indexOf(ghostDomed[hit.instanceId])
+          : (hit.object===domes) ? domedBuilt[hit.instanceId][1]
+          : hit.instanceId;
+    showHouse(i,true);
+  }
+});
 function search(){
   const q=document.getElementById('q').value.trim(); if(!q) return;
   const byName=Object.entries(NAMES)
@@ -1293,8 +1494,26 @@ addEventListener('resize',()=>{
   renderer.setSize(innerWidth,innerHeight);
 });
 const clock=new THREE.Clock();
+let fpsFrames=0, fpsTime=0;
 renderer.setAnimationLoop(()=>{
-  const t=clock.getElapsedTime();
+  const dt=Math.min(clock.getDelta(),.1), t=clock.elapsedTime;
+  fpsFrames++; fpsTime+=dt;                               // جودة تكيفية للسرعة
+  if(fpsTime>=2.5){
+    const fps=fpsFrames/fpsTime; fpsFrames=0; fpsTime=0;
+    if(fps<30 && pixelCap>1){ pixelCap=Math.max(1,pixelCap-.5); renderer.setPixelRatio(pixelCap); }
+    else if(fps>56 && pixelCap<Math.min(devicePixelRatio,2)){
+      pixelCap=Math.min(Math.min(devicePixelRatio,2),pixelCap+.5);
+      renderer.setPixelRatio(pixelCap);
+    }
+  }
+  birds.children.forEach(b=>{
+    const u=b.userData, a=u.a+t*u.sp;
+    b.position.set(Math.cos(a)*u.r,u.h+Math.sin(t*1.3+u.a*7)*1.1,Math.sin(a)*u.r);
+    b.rotation.y=-a; b.rotation.z=Math.sin(t*6+u.a*9)*.28;
+  });
+  const tr=Math.hypot(controls.target.x,controls.target.z);
+  if(tr>62){ controls.target.x*=62/tr; controls.target.z*=62/tr; }
+  controls.target.y=THREE.MathUtils.clamp(controls.target.y,1,26);
   const ba=t*.032+2.2;                                   // المركب يلف في القناة
   boat.position.set(Math.cos(ba)*62,.12+Math.sin(t*1.4)*.09,Math.sin(ba)*62);
   boat.rotation.set(Math.sin(t*1.1)*.03,-ba-Math.PI/2,Math.sin(t*.9)*.045);
@@ -1306,7 +1525,7 @@ renderer.setAnimationLoop(()=>{
   updateArmy(t);
   if(highlight.visible) highlight.children[0].scale.setScalar(1+Math.sin(t*4)*.1);
   if(camAnim){
-    camAnim.t=Math.min(1,camAnim.t+.022);
+    camAnim.t=Math.min(1,camAnim.t+dt*.62);
     const e=1-Math.pow(1-camAnim.t,3);
     controls.target.lerpVectors(camAnim.fromT,camAnim.toT,e);
     camera.position.lerpVectors(camAnim.fromC,camAnim.toC,e);
