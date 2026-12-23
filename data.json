@@ -37,14 +37,14 @@
  },
  "our_power": {
   "houses": 78,
-  "soldiers": 129,
+  "soldiers": 130,
   "tanks": 233,
   "cannons": 6,
   "sources": {
-   "houses": "subscribers, YouTube Studio check 2026-12-23 20:48-20:57 Cairo: 78 (-1)",
-   "soldiers": "likes on city episodes 1-11, YouTube Studio check 2026-12-23 20:48-20:57 Cairo: 14+4+11+12+3+25+21+8+14+15+2=129 (ep10 16->15, ep11 +2)",
-   "tanks": "233 all published comments on the channel's 30 videos including the channel's own replies (Ahmed's rule decided 2026-12-23: every published comment = tank, including channel replies); recount 2026-12-23 ~22:28 Cairo: 233 total = 101 viewer comments + 132 channel replies/comments; names on houses stay per distinct commenter (24 names, incl. house 35 علي (@HishamAlkhartabil)); 2 held-for-review comments not counted",
-   "cannons": "shares on city episodes 1-9, YouTube Studio check 2026-12-23 20:48-20:57 Cairo: 2+0+0+2+0+1+0+0+1=6 (unchanged; ep10-11 shares not yet in analytics)"
+   "houses": "subscribers, YouTube Studio check 2026-12-23 23:36-23:43 Cairo: 78 (unchanged)",
+   "soldiers": "likes on city episodes 1-11, YouTube Studio check 2026-12-23 23:36-23:43 Cairo: 14+4+11+12+3+25+21+8+14+15+3=130 (ep11 2->3)",
+   "tanks": "233 all published comments on the channel's 30 videos including the channel's own replies (Ahmed's rule decided 2026-12-23: every published comment = tank, including channel replies); YouTube Studio check 2026-12-23 23:36-23:43 Cairo: 233 total (218 on 29 Shorts + 15 on long video), unchanged, no new viewer comments, no new distinct commenters (24 names, incl. house 35 علي (@HishamAlkhartabil)); 2 held-for-review comments not counted",
+   "cannons": "shares on city episodes 1-11, YouTube Studio check 2026-12-23 23:36-23:43 Cairo: 2+0+0+2+0+1+0+0+1+0+0=6 (unchanged; ep1-9 analytics through 2026-12-22, ep10-11 shares 0)"
   }
  },
  "rules": {
