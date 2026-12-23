@@ -25,9 +25,9 @@
   "33": "ادم (@Modestyboutique143)",
   "34": "لتين (@MohammedALSufyani-i1b)"
  },
- "previous_subscribers": 78,
+ "previous_subscribers": 79,
  "storm_nights_left": 6,
- "subscribers": 79,
+ "subscribers": 78,
  "rival_city": {
   "houses": 100000,
   "soldiers": 500000,
@@ -35,15 +35,15 @@
   "army_power": 1000000
  },
  "our_power": {
-  "houses": 79,
-  "soldiers": 128,
+  "houses": 78,
+  "soldiers": 129,
   "tanks": 23,
   "cannons": 6,
   "sources": {
-   "houses": "subscribers, YouTube Studio check 2026-12-23 16:36-16:39 Cairo: 79 (+1)",
-   "soldiers": "likes on city episodes 1-10, YouTube Studio check 2026-12-23 16:36-16:39 Cairo: 14+4+11+12+3+25+21+8+14+16=128 (+2, all from episode 10)",
-   "tanks": "23 documented published comment names; no new viewer comments since 15:41 check 2026-12-23; 2 held-for-review comments not counted (rechecked 16:36-16:39)",
-   "cannons": "shares on city episodes 1-10, YouTube Studio check 2026-12-23 16:36-16:39 Cairo: 2+0+0+2+0+1+0+0+1+0=6 (unchanged)"
+   "houses": "subscribers, YouTube Studio check 2026-12-23 20:48-20:57 Cairo: 78 (-1)",
+   "soldiers": "likes on city episodes 1-11, YouTube Studio check 2026-12-23 20:48-20:57 Cairo: 14+4+11+12+3+25+21+8+14+15+2=129 (ep10 16->15, ep11 +2)",
+   "tanks": "23 documented published comment names; no new unreplied viewer comments at 2026-12-23 20:48-20:57 check; 2 held-for-review comments not counted",
+   "cannons": "shares on city episodes 1-9, YouTube Studio check 2026-12-23 20:48-20:57 Cairo: 2+0+0+2+0+1+0+0+1=6 (unchanged; ep10-11 shares not yet in analytics)"
   }
  },
  "rules": {
