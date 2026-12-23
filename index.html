@@ -232,7 +232,7 @@
 <aside class="panel" id="versus">
   <h2>⚔️ المواجهة</h2>
   <div id="vsRows"></div>
-  <div id="rules">🏠 الاشتراك = بيت<br>🪖 اللايك = جندي يحمي المدينة<br>💬 التعليق = اسمك على بيتك + دبابة<br>📤 المشاركة = مدفع<br>⚔️ جيشنا ظاهر حوالين السور وفي الميدان</div>
+  <div id="rules">🏠 الاشتراك = بيت<br>🪖 اللايك = جندي يحمي المدينة<br>💬 التعليق = اسمك على بيتك + دبابة<br>📤 المشاركة = مدفع<br>⚔️ جيشنا ظاهر حوالين السور وفي الميدان<br>🪖 وساحة الجيش برّه البوابة فيها العرض العسكري</div>
 </aside>
 
 <nav id="nav" aria-label="التنقل في المدينة">
@@ -241,6 +241,7 @@
   <button class="mobile-only" data-panel="versus" aria-expanded="false">⚔️ المواجهة</button>
   <button data-view="plaza">🏰 الميدان وبرج النور</button>
   <button data-view="gate">⚔️ البوابة والجيش</button>
+  <button data-view="army">🪖 ساحة الجيش</button>
   <button data-view="castle">👑 القلعة</button>
   <button data-view="market">🛍️ السوق</button>
   <button id="togglePanels">👁️ إخفاء اللوحات</button>
@@ -253,7 +254,7 @@
   <a href="https://www.youtube.com/@sanduqalajaib?sub_confirmation=1" target="_blank" rel="noopener">اشترك في صندوق العجائب 📦</a>
 </div>
 
-<div id="hint">اسحب للتدوير • قرّب بالعجلة • اضغط على أي بيت • دبل كليك للتركيز • أزرار 1-5 للتنقل</div>
+<div id="hint">اسحب للتدوير • قرّب بالعجلة • اضغط على أي بيت • دبل كليك للتركيز • أزرار 1-6 للتنقل</div>
 <footer>مدينة صندوق العجائب © 2026 Ahmed Fadl — جميع الحقوق محفوظة</footer>
 
 <script>
@@ -276,7 +277,7 @@
     document.documentElement.style.setProperty('--head-h',head.offsetHeight+'px');
     hint.textContent=window.matchMedia('(pointer: coarse)').matches
       ? 'اسحب للتدوير • قرّب بإصبعين • اضغط على أي بيت'
-      : 'اسحب للتدوير • قرّب بالعجلة • اضغط على أي بيت • دبل كليك للتركيز • أزرار 1-5 للتنقل';
+      : 'اسحب للتدوير • قرّب بالعجلة • اضغط على أي بيت • دبل كليك للتركيز • أزرار 1-6 للتنقل';
   }
   if(window.ResizeObserver) new ResizeObserver(syncLayout).observe(head);
   window.addEventListener('resize',syncLayout); syncLayout();
@@ -350,7 +351,14 @@ const stoneTex = canvasTex(256,256,(g)=>{
     g.fillStyle=`rgba(${170+rng()*60|0},${110+rng()*40|0},60,${.10+rng()*.14})`;
     g.fillRect(x*64+(y%2)*32-32, y*32, 62, 30);
   }
-  g.strokeStyle='rgba(120,72,36,.4)'; g.lineWidth=2;
+  for(let i=0;i<2600;i++){ // حبيبات وشروخ خفيفة في الحجر
+    g.fillStyle = rng()<.5 ? 'rgba(120,72,36,.20)' : 'rgba(255,244,214,.22)';
+    g.fillRect(rng()*256, rng()*256, 1.8, 1.8);
+  }
+  g.strokeStyle='rgba(110,64,32,.28)'; g.lineWidth=1;
+  for(let i=0;i<14;i++){ const x=rng()*256,y=rng()*256;
+    g.beginPath(); g.moveTo(x,y); g.lineTo(x+rr(-26,26),y+rr(8,30)); g.stroke(); }
+  g.strokeStyle='rgba(120,72,36,.45)'; g.lineWidth=2;
   for(let y=0;y<=8;y++){ g.beginPath(); g.moveTo(0,y*32); g.lineTo(256,y*32); g.stroke(); }
 });
 stoneTex.wrapS = stoneTex.wrapT = THREE.RepeatWrapping;
@@ -454,7 +462,7 @@ renderer.setSize(innerWidth,innerHeight);
 renderer.shadowMap.enabled = true;
 renderer.shadowMap.type = THREE.PCFSoftShadowMap;
 renderer.toneMapping = THREE.ACESFilmicToneMapping;
-renderer.toneMappingExposure = 1.3;
+renderer.toneMappingExposure = 1.22; // تباين أوضح وألوان أقرب للواقع
 renderer.outputColorSpace = THREE.SRGBColorSpace;
 document.getElementById('scene').appendChild(renderer.domElement);
 document.getElementById('loading')?.remove();
@@ -510,11 +518,11 @@ scene.add(new THREE.HemisphereLight(0xa88ad8, 0xd98a4c, 1.05));
 scene.add(new THREE.AmbientLight(0xffcf9e, .32));
 const rimLight = new THREE.DirectionalLight(0x3fd8d0, .85);   // إضاءة حافة تركوازية
 rimLight.position.set(90, 42, 70); scene.add(rimLight);
-const sun = new THREE.DirectionalLight(0xffb066, 3.05);
+const sun = new THREE.DirectionalLight(0xffb066, 3.25);
 sun.position.copy(SUN_POS); sun.castShadow = true;
 sun.shadow.mapSize.set(smallScreen.matches ? 1024 : 2048, smallScreen.matches ? 1024 : 2048);
-Object.assign(sun.shadow.camera, {left:-78,right:78,top:78,bottom:-78,near:10,far:300});
-sun.shadow.bias = -0.0006; sun.shadow.normalBias = .35; sun.shadow.radius = 6;
+Object.assign(sun.shadow.camera, {left:-130,right:130,top:130,bottom:-130,near:10,far:400}); // يشمل ساحة الجيش
+sun.shadow.bias = -0.0004; sun.shadow.normalBias = .16; sun.shadow.radius = 4; // ظلال أحدّ وأوضح
 scene.add(sun);
 const bounce = new THREE.DirectionalLight(0xff9a5c, .5);  // انعكاس دافي من الرمل
 bounce.position.set(60, 12, 90); scene.add(bounce);
@@ -1225,13 +1233,30 @@ const contactMat = new THREE.MeshBasicMaterial({color:0x2a1408,transparent:true,
   opacity:.34,depthWrite:false});
 const contactGeo = (rx,rz)=>{ const g=new THREE.CircleGeometry(1,22);
   g.rotateX(-Math.PI/2); g.scale(rx,1,rz); g.translate(0,.035,0); return g; };
+const camoTex = canvasTex(256,256,(g)=>{        // تمويه عسكري مرقّط
+  g.fillStyle='#d6dbc6'; g.fillRect(0,0,256,256);
+  const tones=['rgba(90,105,60,.55)','rgba(60,70,45,.5)','rgba(140,115,70,.5)',
+               'rgba(45,55,40,.45)','rgba(170,160,120,.5)'];
+  for(let i=0;i<240;i++){
+    g.fillStyle=tones[i%tones.length];
+    g.beginPath();
+    g.ellipse(rng()*256,rng()*256,rr(9,34),rr(6,20),rng()*3.2,0,Math.PI*2);
+    g.fill();
+  }
+  for(let i=0;i<1800;i++){
+    g.fillStyle=rng()<.5?'rgba(40,45,30,.18)':'rgba(255,255,240,.14)';
+    g.fillRect(rng()*256,rng()*256,1.6,1.6);
+  }
+});
+camoTex.wrapS = camoTex.wrapT = THREE.RepeatWrapping;
 const ARMY_MATS = {
-  body: armyMat(0xffffff,.72,.12),              // لونه بيتلوّن لكل وحدة
-  dark: armyMat(0x2e2a26,.9,.05),
-  teal: armyMat(0x0e7c86,.55,.15),
+  body: new THREE.MeshStandardMaterial({color:0xffffff,map:camoTex,bumpMap:camoTex,
+    bumpScale:.12,roughness:.62,metalness:.22}), // مموّه، ولونه بيتلوّن لكل وحدة
+  dark: armyMat(0x2e2a26,.82,.18),
+  teal: armyMat(0x0e7c86,.42,.3),
   gold: armyMat(0xf7b733,.38,.45),
   wood: armyMat(0x7a4a26,.9,0),
-  bronze: armyMat(0x4a4238,.6,.35),
+  bronze: armyMat(0x4a4238,.45,.55),
   skin: armyMat(0xd99a68,.85,0),
   light: new THREE.MeshStandardMaterial({color:0xffe2a0,emissive:0xffb84d,
     emissiveIntensity:2.2,roughness:.4}),
@@ -1514,6 +1539,129 @@ updateArmy(0);
   scene.add(sp);
 }
 
+// ---------- ساحة الجيش: ساحة عرض عسكرية برّه البوابة ----------
+// صفوف منظمة من الدبابات والجنود والمدافع بأعداد our_power الحقيقية
+// (سقف بصري للعرض بس لو العدد كبر قوي، والعدّادات على اللافتة بالرقم الحقيقي).
+const YARD_POS = V3(52, 0, 84);
+const YARD_YAW = Math.PI/2 - Math.atan2(YARD_POS.z, YARD_POS.x); // وشّها لبرّه، ناحية مدينة الظلام
+const yardPoint = (x,y,z)=>{
+  const c=Math.cos(YARD_YAW), s=Math.sin(YARD_YAW);
+  return V3(YARD_POS.x + x*c + z*s, y, YARD_POS.z - x*s + z*c);
+};
+{
+  const yard = new THREE.Group();
+  yard.position.copy(YARD_POS); yard.rotation.y = YARD_YAW; scene.add(yard);
+  const stone = sandMat(0xe3b47e), gold = sandMat(0xf7b733,.4),
+        teal = domeMat(0x14a0a0);
+
+  // منصة الساحة وأرضية العرض المخططة
+  const base = box(59,.65,43,stone,0,.32,0,yard);
+  base.receiveShadow = true;
+  const yardTex = canvasTex(1024,768,(g)=>{
+    g.fillStyle='#8a6a44'; g.fillRect(0,0,1024,768);
+    for(let i=0;i<9000;i++){
+      g.fillStyle = rng()<.5 ? 'rgba(60,40,20,.25)' : 'rgba(255,230,190,.16)';
+      g.fillRect(rng()*1024, rng()*768, 2, 2);
+    }
+    for(let i=0;i<70;i++){ // بقع وآثار جنزير على أرضية العرض
+      g.fillStyle='rgba(45,32,18,.16)';
+      g.beginPath(); g.ellipse(rng()*1024,rng()*768,rr(18,70),rr(6,18),rng()*.6-.3,0,Math.PI*2); g.fill();
+    }
+    g.fillStyle='rgba(40,28,16,.22)';
+    for(let x=90;x<1024;x+=128){ g.fillRect(x,40,13,688); g.fillRect(x+34,40,13,688); }
+    g.strokeStyle='rgba(255,244,214,.30)'; g.lineWidth=3;
+    for(let x=64;x<1024;x+=64){ g.beginPath(); g.moveTo(x,24); g.lineTo(x,744); g.stroke(); }
+    for(let y=64;y<768;y+=64){ g.beginPath(); g.moveTo(24,y); g.lineTo(1000,y); g.stroke(); }
+    g.strokeStyle='#f7b733'; g.lineWidth=14; g.strokeRect(14,14,996,740);
+    g.strokeStyle='#14a0a0'; g.lineWidth=6; g.strokeRect(34,34,956,700);
+    g.beginPath(); g.arc(512,384,86,0,Math.PI*2);
+    g.strokeStyle='rgba(247,183,51,.75)'; g.lineWidth=8; g.stroke();
+    g.fillStyle='rgba(247,183,51,.85)';
+    g.font='900 92px "Noto Kufi Arabic",sans-serif';
+    g.textAlign='center'; g.textBaseline='middle'; g.fillText('⚔️',512,392);
+  });
+  const floor = new THREE.Mesh(new THREE.PlaneGeometry(57,41),
+    new THREE.MeshStandardMaterial({map:yardTex,bumpMap:yardTex,bumpScale:.22,roughness:.92}));
+  floor.rotation.x = -Math.PI/2; floor.position.y = .66;
+  floor.receiveShadow = true; yard.add(floor);
+  for(const sx of [-28.7,28.7]) box(.7,.9,42.4,gold,sx,.85,0,yard);   // حواف ذهبية
+  box(58,.9,.7,gold,0,.85,20.9,yard);
+
+  // بوابة الساحة من ناحية المدينة: برجان وقبة ولافتة
+  for(const sx of [-5.2,5.2]){
+    cyl(1.35,1.6,7.6,stone,sx,4.4,-19.6,yard,18);
+    const cap = mesh(new THREE.SphereGeometry(1.55,20,12,0,Math.PI*2,0,Math.PI/2),
+      teal,sx,8.2,-19.6,yard);
+    cap.scale.y = 1.18;
+    mesh(new THREE.SphereGeometry(.24,10,8),gold,sx,10.25,-19.6,yard);
+    archWindow(yard,sx,5.6,-18.15,0,false,.5,.8);
+  }
+  box(12.6,1.15,1.5,stone,0,8.15,-19.6,yard);
+  box(13,.32,1.7,gold,0,8.85,-19.6,yard);
+  const banner = new THREE.Mesh(new THREE.PlaneGeometry(2.1,2.6),
+    new THREE.MeshStandardMaterial({map:emblemTex,roughness:.8,side:THREE.DoubleSide}));
+  banner.position.set(0,5.9,-18.75); yard.add(banner);
+
+  // أعلام على جانبي الساحة + كشافات في الأركان
+  const flagMats = [teal, gold, sandMat(0x7a3a8c,.6)];
+  let fi = 0;
+  for(const sx of [-27.4,27.4]) for(let z=-16; z<=16; z+=8){
+    cyl(.07,.09,7.2,sandMat(0x6e4510),sx,4.2,z,yard,8);
+    mesh(new THREE.SphereGeometry(.17,10,8),gold,sx,7.95,z,yard);
+    const flag = new THREE.Mesh(new THREE.PlaneGeometry(2.3,1.25),
+      new THREE.MeshStandardMaterial({color:flagMats[fi++%3].color,roughness:.75,
+        side:THREE.DoubleSide}));
+    flag.position.set(sx + (sx<0?1.18:-1.18), 7.05, z); yard.add(flag);
+  }
+  for(const [lx,lz] of [[-27,-19],[27,-19],[-27,19],[27,19]]){
+    cyl(.09,.11,5.4,sandMat(0x4a4238),lx,3.3,lz,yard,8);
+    mesh(new THREE.SphereGeometry(.34,12,10),
+      new THREE.MeshStandardMaterial({color:0xffe2a0,emissive:0xffb84d,
+        emissiveIntensity:2.4,roughness:.4}),lx,6.2,lz,yard);
+  }
+
+  // لافتة ساحة الجيش بالعدّادات الحقيقية
+  const signTex = canvasTex(1500,330,(g)=>{
+    const bg=g.createLinearGradient(0,14,0,316);
+    bg.addColorStop(0,'rgba(86,48,104,.96)'); bg.addColorStop(1,'rgba(36,18,50,.96)');
+    g.fillStyle=bg;
+    g.beginPath(); g.roundRect(14,14,1472,302,58); g.fill();
+    g.lineWidth=7; g.strokeStyle='#f7b733'; g.stroke();
+    g.lineWidth=2; g.strokeStyle='rgba(255,244,214,.5)';
+    g.beginPath(); g.roundRect(27,27,1446,276,46); g.stroke();
+    g.textAlign='center'; g.textBaseline='middle';
+    g.fillStyle='#ffd27a'; g.font='900 104px "Noto Kufi Arabic",sans-serif';
+    g.fillText('🪖 ساحة الجيش ⚔️',750,108);
+    g.fillStyle='#fff4d6'; g.font='900 62px "Noto Kufi Arabic",sans-serif';
+    g.fillText(`🛡️ ${fmt(ARMY.tanks)} دبابة • 🪖 ${fmt(ARMY.soldiers)} جندي • 💥 ${fmt(ARMY.cannons)} مدفع`,750,238);
+  });
+  const sign = new THREE.Sprite(new THREE.SpriteMaterial(
+    {map:signTex,transparent:true,depthWrite:false}));
+  sign.scale.set(19,4.18,1);
+  sign.position.copy(yardPoint(0,12.1,-19.6));
+  scene.add(sign);
+
+  // صفوف العرض: دبابات شمال، جنود يمين، مدافع في الصف الأمامي
+  const parade = (geos,count,scale,place)=>{
+    const units = Array.from({length:count},(_,i)=>({phase:i}));
+    const army = buildArmy(geos,units,scale);
+    units.forEach((u,i)=>{
+      const [lx,lz] = place(i);
+      writeUnit(army,i,yardPoint(lx,.66,lz),YARD_YAW);
+    });
+    for(const m of army.meshes) m.instanceMatrix.needsUpdate = true;
+    return army;
+  };
+  parade(tankGeos, Math.min(ARMY.tanks,260), .82, i=>
+    [-25.4 + (i%13)*2.55, -14.6 + Math.floor(i/13)*1.68]);
+  parade(soldierGeos, Math.min(ARMY.soldiers,180), .95, i=>
+    [10.2 + (i%9)*1.78, -14.2 + Math.floor(i/9)*1.5]);
+  parade(cannonGeos, Math.min(ARMY.cannons,24), 1.15, i=>{
+    const n = Math.min(ARMY.cannons,24);
+    return [n<=1 ? 0 : -21 + i*(42/(n-1)), 17.9];
+  });
+}
+
 // جبال بنفسجية بعيدة ورايات على السور وزخارف ذهبية على الشوارع والميدان
 {
   const peaks = instanced(new THREE.ConeGeometry(1,1,7),
@@ -1655,26 +1803,32 @@ const VIEWS={
   overview:[V3(76,58,98),V3(0,5,0)],
   plaza:[V3(24,17,34),V3(0,10,0)],
   gate:[V3(15,9,86),V3(0,4,42)],
+  army:[V3(94,49,150),V3(50,1,82)],
   castle:[V3(-26,20,-8),V3(0,9,-41)],
   market:[V3(MARKET_POS.x+17,14,MARKET_POS.z+20),V3(MARKET_POS.x,3,MARKET_POS.z)],
 };
 const navBtns=[...document.querySelectorAll('#nav button[data-view]')];
-function goView(name){
+function goView(name, instant=false){
   const v=VIEWS[name]; if(!v) return;
-  const camPos=(name==='overview' && innerWidth<innerHeight)
-    ? v[0].clone().multiplyScalar(1.22) : v[0];
-  flyTo(camPos,v[1]);
+  const camPos=(innerWidth<innerHeight && (name==='overview' || name==='army'))
+    ? v[1].clone().add(v[0].clone().sub(v[1]).multiplyScalar(1.28)) : v[0];
+  if(instant){ camera.position.copy(camPos); controls.target.copy(v[1]); camAnim=null;
+    controls.autoRotate=false; clearTimeout(resumeTimer);
+    resumeTimer=setTimeout(()=>controls.autoRotate=true,8000); }
+  else flyTo(camPos,v[1]);
   navBtns.forEach(b=>b.classList.toggle('on',b.dataset.view===name));
 }
 navBtns.forEach(b=>b.onclick=()=>goView(b.dataset.view));
+{ const startView=new URLSearchParams(location.search).get('view');
+  if(startView && VIEWS[startView]) goView(startView, true); }
 document.getElementById('togglePanels').onclick=e=>{
   const off=document.body.classList.toggle('panels-off');
   e.currentTarget.textContent=off?'👁️ إظهار اللوحات':'👁️ إخفاء اللوحات';
 };
 addEventListener('keydown',e=>{
   if(e.target.matches('input,textarea,select')) return;
-  const names=['overview','plaza','gate','castle','market'];
-  if(e.key>='1'&&e.key<='5') goView(names[+e.key-1]);
+  const names=['overview','plaza','gate','army','castle','market'];
+  if(e.key>='1'&&e.key<='6') goView(names[+e.key-1]);
 });
 function focusOn(p){
   const target=V3(p.x,BASE_Y+p.h*.6,p.z);
@@ -1775,7 +1929,7 @@ renderer.setAnimationLoop(()=>{
     b.rotation.y=-a; b.rotation.z=Math.sin(t*6+u.a*9)*.28;
   });
   const tr=Math.hypot(controls.target.x,controls.target.z);
-  if(tr>62){ controls.target.x*=62/tr; controls.target.z*=62/tr; }
+  if(tr>118){ controls.target.x*=118/tr; controls.target.z*=118/tr; } // يشمل ساحة الجيش
   controls.target.y=THREE.MathUtils.clamp(controls.target.y,1,26);
   const ba=t*.032+2.2;                                   // المركب يلف في القناة
   boat.position.set(Math.cos(ba)*62,.12+Math.sin(t*1.4)*.09,Math.sin(ba)*62);
