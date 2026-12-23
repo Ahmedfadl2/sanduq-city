@@ -1,5 +1,5 @@
 {
- "episode": 10,
+ "episode": 11,
  "names": {
   "12": "احمد الريمكس",
   "13": "KinanBenazzouz",
@@ -36,14 +36,14 @@
  },
  "our_power": {
   "houses": 78,
-  "soldiers": 123,
+  "soldiers": 126,
   "tanks": 23,
   "cannons": 6,
   "sources": {
-   "houses": "subscribers, YouTube Studio check 2026-12-23 15:23-15:28 Cairo: 78 (+2 from 76)",
-   "soldiers": "likes on city episodes 1-10, YouTube Studio check 2026-12-23 15:23-15:28 Cairo: 14+4+11+12+3+25+21+8+14+11=123 (+9, all from episode 10)",
-   "tanks": "23 documented published comment names; no new viewer comments since 13:39 check 2026-12-23; 2 held-for-review comments not counted",
-   "cannons": "shares on city episodes 1-10, YouTube Studio check 2026-12-23 15:23-15:28 Cairo: 2+0+0+2+0+1+0+0+1+0=6 (unchanged)"
+   "houses": "subscribers, YouTube Studio check 2026-12-23 15:36-15:41 Cairo: 78 (unchanged)",
+   "soldiers": "likes on city episodes 1-10, YouTube Studio check 2026-12-23 15:36-15:41 Cairo: 14+4+11+12+3+25+21+8+14+14=126 (+3, all from episode 10)",
+   "tanks": "23 documented published comment names; no new viewer comments since 13:39 check 2026-12-23; 2 held-for-review comments not counted (rechecked 15:36-15:41)",
+   "cannons": "shares on city episodes 1-10, YouTube Studio check 2026-12-23 15:36-15:41 Cairo: 2+0+0+2+0+1+0+0+1+0=6 (unchanged)"
   }
  },
  "rules": {
