@@ -1,5 +1,5 @@
 {
- "episode": 11,
+ "episode": 12,
  "names": {
   "12": "احمد الريمكس",
   "13": "KinanBenazzouz",
@@ -24,11 +24,12 @@
   "32": "علي",
   "33": "ادم (@Modestyboutique143)",
   "34": "لتين (@MohammedALSufyani-i1b)",
-  "35": "علي (@HishamAlkhartabil)"
+  "35": "علي (@HishamAlkhartabil)",
+  "36": "رؤيا (@KkbNhr)"
  },
- "previous_subscribers": 79,
+ "previous_subscribers": 78,
  "storm_nights_left": 6,
- "subscribers": 78,
+ "subscribers": 79,
  "rival_city": {
   "houses": 100000,
   "soldiers": 500000,
@@ -36,15 +37,15 @@
   "army_power": 1000000
  },
  "our_power": {
-  "houses": 78,
-  "soldiers": 131,
-  "tanks": 233,
+  "houses": 79,
+  "soldiers": 134,
+  "tanks": 236,
   "cannons": 6,
   "sources": {
-   "houses": "subscribers, YouTube Studio check 2026-12-24 01:37-01:42 Cairo: 78 (unchanged)",
-   "soldiers": "likes on city episodes 1-11, YouTube Studio check 2026-12-24 01:37-01:42 Cairo: 14+4+11+12+3+25+21+8+14+15+4=131 (ep11 3->4)",
-   "tanks": "233 all published comments on the channel's 30 videos including the channel's own replies (Ahmed's rule decided 2026-12-23: every published comment = tank, including channel replies); YouTube Studio check 2026-12-24 01:37-01:42 Cairo: 233 total (218 on 29 Shorts + 15 on long video), unchanged, no new viewer comments, no new distinct commenters (24 names, incl. house 35 علي (@HishamAlkhartabil)); 2 held-for-review comments not counted",
-   "cannons": "shares on city episodes 1-11, YouTube Studio check 2026-12-24 01:37-01:42 Cairo: ep1-9 analytics through 2026-12-22: 2+0+0+2+0+1+0+0+1=6; ep10-11 shares not yet in analytics (last recorded 0+0), total 6 unchanged as far as verifiable"
+   "houses": "subscribers, YouTube Studio check 2026-12-24 09:58-10:11 Cairo: 79 (+1)",
+   "soldiers": "likes on city episodes 1-11, check 2026-12-24 09:58-10:11 Cairo: 14+4+11+12+3+26+22+8+15+15+4=134",
+   "tanks": "236 all published comments on channel's 30 videos including channel replies (Ahmed rule 2026-12-23); Studio content total 239 minus 3 held-for-review = 236, check 2026-12-24 09:58-10:11 Cairo; 3 new published viewer comments, new distinct commenter رؤيا (@KkbNhr) house 36",
+   "cannons": "shares on city episodes 1-11, Studio analytics check 2026-12-24 09:58-10:11 Cairo: 2+0+0+2+0+1+0+0+1+0+0=6"
   }
  },
  "rules": {
