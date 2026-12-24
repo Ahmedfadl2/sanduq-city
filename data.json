@@ -28,9 +28,9 @@
   "36": "رؤيا (@KkbNhr)",
   "37": "تامر ابو الرب (@medooalawneh7206)"
  },
- "previous_subscribers": 79,
+ "previous_subscribers": 82,
  "storm_nights_left": 6,
- "subscribers": 79,
+ "subscribers": 85,
  "rival_city": {
   "houses": 100000,
   "soldiers": 500000,
@@ -38,15 +38,15 @@
   "army_power": 1000000
  },
  "our_power": {
-  "houses": 79,
-  "soldiers": 136,
-  "tanks": 243,
+  "houses": 85,
+  "soldiers": 142,
+  "tanks": 245,
   "cannons": 6,
   "sources": {
-   "houses": "subscribers, YouTube Studio check 2026-12-24 16:08-16:21 Cairo: 79 (unchanged)",
-   "soldiers": "likes on city episodes 1-12, check 2026-12-24 16:08-16:21 Cairo: 14+4+11+12+3+26+22+8+15+15+6+0=136 (unchanged)",
-   "tanks": "243 all published comments on all channel videos including channel replies (Ahmed rule 2026-12-23); Studio content-list total 228 Shorts + 15 long = 243, 3 held-for-review not counted, check 2026-12-24 16:08-16:21 Cairo; was 241 at 16:05, +1 new viewer comment from @medooalawneh7206 (تامر ابو الرب, house 37) on city ep11 ~16:12 + 1 channel reply posted = 243",
-   "cannons": "shares on city episodes 1-11 = 6 (Studio analytics through 2026-12-23: ep1 2, ep4 2, ep6 1, ep9 1); ep12 (2026-12-24) not yet in analytics, check 2026-12-24 16:08-16:21 Cairo"
+   "houses": "subscribers, YouTube Studio check 2026-12-24 22:23-22:30 Cairo: 85 (was 82 at 17:36-17:45, +3; 15 left to 100 tower)",
+   "soldiers": "likes on city episodes 1-13, check 2026-12-24 22:23-22:30 Cairo: 14+4+11+12+3+27+22+8+15+15+10+0+1=142 (ep6 +1, ep11 +2, ep13 new +1)",
+   "tanks": "245 all published comments on all channel videos including channel replies (Ahmed rule 2026-12-23); Studio total 230 Shorts + 15 long = 245, 3 held-for-review not counted, check 2026-12-24 22:23-22:30 Cairo; +1 vs 244 is channel comment on city ep13, no new viewer comment after @medooalawneh7206 ~16:12, no reply posted",
+   "cannons": "shares on city episodes = 6 (last verified Studio analytics through 2026-12-23: ep1 2, ep4 2, ep6 1, ep9 1); shares metric unavailable in 2026-12-24 22:23-22:30 check, kept 6"
   }
  },
  "rules": {
