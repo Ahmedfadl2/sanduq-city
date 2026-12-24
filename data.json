@@ -1,5 +1,5 @@
 {
- "episode": 12,
+ "episode": 13,
  "names": {
   "12": "احمد الريمكس",
   "13": "KinanBenazzouz",
@@ -27,7 +27,7 @@
   "35": "علي (@HishamAlkhartabil)",
   "36": "رؤيا (@KkbNhr)"
  },
- "previous_subscribers": 78,
+ "previous_subscribers": 79,
  "storm_nights_left": 6,
  "subscribers": 79,
  "rival_city": {
@@ -38,14 +38,14 @@
  },
  "our_power": {
   "houses": 79,
-  "soldiers": 134,
-  "tanks": 236,
+  "soldiers": 136,
+  "tanks": 241,
   "cannons": 6,
   "sources": {
-   "houses": "subscribers, YouTube Studio check 2026-12-24 09:58-10:11 Cairo: 79 (+1)",
-   "soldiers": "likes on city episodes 1-11, check 2026-12-24 09:58-10:11 Cairo: 14+4+11+12+3+26+22+8+15+15+4=134",
-   "tanks": "236 all published comments on channel's 30 videos including channel replies (Ahmed rule 2026-12-23); Studio content total 239 minus 3 held-for-review = 236, check 2026-12-24 09:58-10:11 Cairo; 3 new published viewer comments, new distinct commenter رؤيا (@KkbNhr) house 36",
-   "cannons": "shares on city episodes 1-11, Studio analytics check 2026-12-24 09:58-10:11 Cairo: 2+0+0+2+0+1+0+0+1+0+0=6"
+   "houses": "subscribers, YouTube Studio check 2026-12-24 15:57-16:05 Cairo: 79 (unchanged from morning)",
+   "soldiers": "likes on city episodes 1-12, check 2026-12-24 15:57-16:05 Cairo: 14+4+11+12+3+26+22+8+15+15+6+0=136",
+   "tanks": "241 all published comments on all channel videos including channel replies (Ahmed rule 2026-12-23); Studio content-list total 226 Shorts + 15 long = 241, 3 held-for-review not counted, check 2026-12-24 15:57-16:05 Cairo; no new viewer comments since 10:11, 0 replies posted",
+   "cannons": "shares on city episodes 1-11 = 6 (Studio analytics through 2026-12-23: ep1 2, ep4 2, ep6 1, ep9 1); 2026-12-24 shares incl. ep12 not yet in analytics, check 2026-12-24 15:57-16:05 Cairo"
   }
  },
  "rules": {
