@@ -39,14 +39,14 @@
  },
  "our_power": {
   "houses": 84,
-  "soldiers": 143,
-  "tanks": 262,
+  "soldiers": 144,
+  "tanks": 277,
   "cannons": 6,
   "sources": {
-   "houses": "subscribers, YouTube Studio check 2026-12-25 10:00-10:11 Cairo: 84 (16 left to 100 tower; ep13 production was 79)",
-   "soldiers": "likes on city episodes 1-13 = 143 (14+4+11+12+3+26+22+8+15+15+11+0+2; Studio check 2026-12-25 10:00-10:11 Cairo, ep12=0 ep13=2 confirmed)",
-   "tanks": "262 all published comments on all channel videos including channel replies (Ahmed rule 2026-12-23); Studio check 2026-12-25 10:00-10:11 Cairo: 246 Shorts + 16 long = 262, 3 held for review not counted, no new viewer comments since 08:37, 0 replies posted",
-   "cannons": "shares on city episodes 1-13 = 6 (2+0+0+2+0+1+0+0+1+0+0+0+0; rechecked 2026-12-25 10:00-10:11 Cairo, unchanged)"
+   "houses": "subscribers, YouTube Studio check 2026-12-25 11:36-11:45 Cairo: 84 (unchanged; 16 left to 100 tower)",
+   "soldiers": "likes on city episodes 1-13 = 144 (14+4+11+12+3+26+22+8+15+15+11+1+2; Studio check 2026-12-25 11:36-11:45 Cairo, ep12 0->1)",
+   "tanks": "277 all published comments on all channel videos including channel replies (Ahmed rule 2026-12-23); Studio check 2026-12-25 11:36-11:45 Cairo: 270 before replies (253 Shorts + 17 long), +7 channel replies to @-ninjatv1301 heart comments = 277 (259 Shorts + 18 long), 3 held for review not counted, no new distinct commenter",
+   "cannons": "shares on city episodes 1-13 = 6 (2+0+0+2+0+1+0+0+1+0+0+0+0; rechecked 2026-12-25 11:36-11:45 Cairo, unchanged)"
   }
  },
  "rules": {
