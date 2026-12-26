@@ -43,13 +43,13 @@
  "our_power": {
   "houses": 88,
   "soldiers": 157,
-  "tanks": 291,
+  "tanks": 289,
   "cannons": 6,
   "sources": {
-   "houses": "subscribers, YouTube Studio check 2026-12-26 19:36-19:42 Cairo: 88 (unchanged; 12 left to 100 tower)",
-   "soldiers": "likes on city episodes 1-17 = 157 (14+4+11+12+3+26+22+8+15+15+13+1+2+3+2+6+0; Studio check 2026-12-26 19:36-19:42 Cairo; ep17 published, 0 likes yet)",
-   "tanks": "291 all published comments on all channel videos including channel replies (Ahmed rule 2026-12-23); Studio check 2026-12-26 19:36-19:42 Cairo: 273 Shorts + 18 long, +3 from channel pinned comments on city ep17, dark-city serial ep1 and the pre-pharaohs book video, 4 held for review not counted; no new distinct commenters (newest still صالح محمد (@صالحمحمد-ض3ع9ع) house 40); no unanswered comments, no new replies this run",
-   "cannons": "shares on city episodes = 6 (Studio analytics 2026-11-28 to 2026-12-25; check 2026-12-26 19:36-19:42 Cairo; 2026-12-26 shares not yet in analytics)"
+   "houses": "subscribers, YouTube Studio check 2026-12-26 20:40-20:55 Cairo: 88 (unchanged; 12 left to 100 tower)",
+   "soldiers": "likes on city episodes 1-17 = 157 (14+4+11+12+3+26+22+8+15+15+13+1+2+3+2+6+0; Studio check 2026-12-26 20:40-20:55 Cairo; ep17 0 likes yet)",
+   "tanks": "289 all published comments on all channel videos including channel replies (Ahmed rule 2026-12-23); Studio recount video-by-video 2026-12-26 20:40-20:55 Cairo: 271 Shorts + 18 long, 4 held for review not counted; -2 vs previous 291 (previous sum error or 2 deletions, unclear); no new distinct commenters (newest still صالح محمد (@صالحمحمد-ض3ع9ع) house 40); no unanswered comments, no new replies this run",
+   "cannons": "shares on city episodes = 6 (Studio analytics through 2026-12-25; check 2026-12-26 20:40-20:55 Cairo; 2026-12-26 shares not yet in analytics)"
   }
  },
  "rules": {
