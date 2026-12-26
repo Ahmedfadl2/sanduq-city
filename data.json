@@ -32,7 +32,7 @@
  },
  "previous_subscribers": 86,
  "storm_nights_left": 6,
- "subscribers": 87,
+ "subscribers": 88,
  "rival_city": {
   "houses": 100000,
   "soldiers": 500000,
@@ -40,15 +40,15 @@
   "army_power": 1000000
  },
  "our_power": {
-  "houses": 87,
-  "soldiers": 147,
-  "tanks": 283,
+  "houses": 88,
+  "soldiers": 151,
+  "tanks": 284,
   "cannons": 6,
   "sources": {
-   "houses": "subscribers, YouTube Studio check 2026-12-26 11:38-11:43 Cairo: 87 (unchanged; 13 left to 100 tower)",
-   "soldiers": "likes on city episodes 1-15 = 147 (14+4+11+12+3+26+22+8+15+15+11+1+2+2+1; rechecked ep14=2 ep15=1 Studio analytics 2026-12-26 11:38-11:43 Cairo, unchanged)",
-   "tanks": "283 all published comments on all channel videos including channel replies (Ahmed rule 2026-12-23); Studio check 2026-12-26 11:38-11:43 Cairo: 265 Shorts + 18 long, +1 vs 282 from channel's own comment on new Short, no new viewer comments, no replies sent, 4 held for review not counted; newest distinct commenter ام مريم (@ablaamara2390) house 39",
-   "cannons": "shares on city episodes = 6 (Studio analytics through 2026-12-24; ep14-15 shares 0 in per-video analytics 2026-12-26 11:38-11:43 Cairo)"
+   "houses": "subscribers, YouTube Studio check 2026-12-26 13:55-13:58 Cairo: 88 (+1; 12 left to 100 tower)",
+   "soldiers": "likes on city episodes 1-16 = 151 (14+4+11+12+3+26+22+8+15+15+11+1+2+3+1+3; Studio content page 2026-12-26 13:55-13:58 Cairo, ep14 2->3, ep16 new with 3)",
+   "tanks": "284 all published comments on all channel videos including channel replies (Ahmed rule 2026-12-23); Studio check 2026-12-26 13:55-13:58 Cairo: 266 Shorts + 18 long, +1 vs 283 from channel pinned comment on ep16, no new viewer comments, no replies sent, 4 held for review not counted; newest distinct commenter ام مريم (@ablaamara2390) house 39",
+   "cannons": "shares on city episodes = 6 (Studio analytics through 2026-12-25, ep14-15 shares 0; ep16 shares not yet in analytics, check 2026-12-26 13:55-13:58 Cairo)"
   }
  },
  "rules": {
