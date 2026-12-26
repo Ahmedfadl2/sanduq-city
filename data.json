@@ -27,11 +27,12 @@
   "35": "علي (@HishamAlkhartabil)",
   "36": "رؤيا (@KkbNhr)",
   "37": "تامر ابو الرب (@medooalawneh7206)",
-  "38": "Saly Saly (@SalySaly-q4c)"
+  "38": "Saly Saly (@SalySaly-q4c)",
+  "39": "ام مريم (@ablaamara2390)"
  },
- "previous_subscribers": 84,
+ "previous_subscribers": 86,
  "storm_nights_left": 6,
- "subscribers": 86,
+ "subscribers": 87,
  "rival_city": {
   "houses": 100000,
   "soldiers": 500000,
@@ -39,15 +40,15 @@
   "army_power": 1000000
  },
  "our_power": {
-  "houses": 86,
-  "soldiers": 148,
-  "tanks": 280,
+  "houses": 87,
+  "soldiers": 147,
+  "tanks": 282,
   "cannons": 6,
   "sources": {
-   "houses": "subscribers, YouTube Studio check 2026-12-26 08:36-08:57 Cairo: 86 (unchanged; 14 left to 100 tower)",
-   "soldiers": "likes on city episodes 1-15 = 148 (14+4+11+12+3+26+22+8+15+15+13+1+2+2+0; public like buttons verified 2026-12-26 08:36-08:57 Cairo)",
-   "tanks": "280 all published comments on all channel videos including channel replies (Ahmed rule 2026-12-23); Studio check 2026-12-26 08:36-08:57 Cairo: 262 Shorts + 18 long = 280, 4 held for review not counted, no unreplied viewer comments, 0 replies posted; new distinct commenter Saly Saly (@SalySaly-q4c) added as house 38 (comment on ep4 ~4 days ago, already replied)",
-   "cannons": "shares on city episodes 1-13 = 6 (2+0+0+2+0+1+0+0+1+0+0+0+0; Studio analytics through 2026-12-24 rechecked 2026-12-26 08:36-08:57 Cairo, ep14-15 not yet in analytics)"
+   "houses": "subscribers, YouTube Studio check 2026-12-26 10:36-10:57 Cairo: 87 (+1; 13 left to 100 tower)",
+   "soldiers": "likes on city episodes 1-15 = 147 (14+4+11+12+3+26+22+8+15+15+11+1+2+2+1; Studio check 2026-12-26 10:36-10:57 Cairo, eps1-11 from analytics through 2026-12-24 and eps12-15 from Shorts pages, so -1 vs 148 may be unlike or analytics lag)",
+   "tanks": "282 all published comments on all channel videos including channel replies (Ahmed rule 2026-12-23); Studio check 2026-12-26 10:36-10:57 Cairo: 281 before reply (263 Shorts + 18 long), 1 reply posted to new commenter, 282 after (264 Shorts + 18 long), 4 held for review not counted; newest distinct commenter ام مريم (@ablaamara2390) house 39",
+   "cannons": "shares on city episodes = 6 (Studio analytics through 2026-12-24 rechecked 2026-12-26 10:36-10:57 Cairo; ep14-15 shares not yet in analytics)"
   }
  },
  "rules": {
