@@ -42,14 +42,14 @@
  },
  "our_power": {
   "houses": 88,
-  "soldiers": 155,
+  "soldiers": 156,
   "tanks": 286,
   "cannons": 6,
   "sources": {
-   "houses": "subscribers, YouTube Studio check 2026-12-26 15:35-15:50 Cairo: 88 (unchanged; 12 left to 100 tower)",
-   "soldiers": "likes on city episodes 1-16 = 155 (14+4+11+12+3+26+22+8+15+15+13+1+2+3+2+4; Studio check 2026-12-26 15:35-15:50 Cairo, ep11 11->13, ep15 1->2, ep16 3->4)",
-   "tanks": "286 all published comments on all channel videos including channel replies (Ahmed rule 2026-12-23); Studio check 2026-12-26 15:35-15:50 Cairo: 268 Shorts + 18 long, +2 vs 284 (new viewer comment صالح محمد @صالحمحمد-ض3ع9ع on ep15 + channel reply sent), 4 held for review not counted; newest distinct commenter صالح محمد (@صالحمحمد-ض3ع9ع) house 40",
-   "cannons": "shares on city episodes = 6 (Studio analytics through 2026-12-25, ep16 not yet in analytics; check 2026-12-26 15:35-15:50 Cairo)"
+   "houses": "subscribers, YouTube Studio check 2026-12-26 16:08-16:17 Cairo: 88 (unchanged; 12 left to 100 tower)",
+   "soldiers": "likes on city episodes 1-16 = 156 (14+4+11+12+3+26+22+8+15+15+13+1+2+3+2+5; Studio check 2026-12-26 16:08-16:17 Cairo, ep16 4->5; ep17 not yet published)",
+   "tanks": "286 all published comments on all channel videos including channel replies (Ahmed rule 2026-12-23); Studio check 2026-12-26 16:08-16:17 Cairo: 268 Shorts + 18 long, unchanged, 4 held for review not counted; newest distinct commenter صالح محمد (@صالحمحمد-ض3ع9ع) house 40; no unanswered comments",
+   "cannons": "shares on city episodes = 6 (Studio analytics through 2026-12-25; check 2026-12-26 16:08-16:17 Cairo)"
   }
  },
  "rules": {
