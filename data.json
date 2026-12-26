@@ -42,14 +42,14 @@
  },
  "our_power": {
   "houses": 88,
-  "soldiers": 156,
-  "tanks": 287,
+  "soldiers": 157,
+  "tanks": 288,
   "cannons": 6,
   "sources": {
-   "houses": "subscribers, YouTube Studio check 2026-12-26 16:37-16:41 Cairo: 88 (unchanged; 12 left to 100 tower)",
-   "soldiers": "likes on city episodes 1-16 = 156 (14+4+11+12+3+26+22+8+15+15+13+1+2+3+2+5; Studio check 2026-12-26 16:37-16:41 Cairo, unchanged; ep17 not yet published)",
-   "tanks": "287 all published comments on all channel videos including channel replies (Ahmed rule 2026-12-23); Studio check 2026-12-26 16:37-16:41 Cairo: 269 Shorts + 18 long, +1 from channel's own comment on مسلسل مدينة الظلام ep1, 4 held for review not counted; newest distinct commenter صالح محمد (@صالحمحمد-ض3ع9ع) house 40; no unanswered comments, no new replies this run",
-   "cannons": "shares on city episodes = 6 (Studio analytics 2026-11-28 to 2026-12-25; check 2026-12-26 16:37-16:41 Cairo; 2026-12-26 shares not yet in analytics)"
+   "houses": "subscribers, YouTube Studio check 2026-12-26 17:37-17:44 Cairo: 88 (unchanged; 12 left to 100 tower)",
+   "soldiers": "likes on city episodes 1-16 = 157 (14+4+11+12+3+26+22+8+15+15+13+1+2+3+2+6; Studio check 2026-12-26 17:37-17:44 Cairo, +1 on ep16; ep17 not yet published)",
+   "tanks": "288 all published comments on all channel videos including channel replies (Ahmed rule 2026-12-23); Studio check 2026-12-26 17:37-17:44 Cairo: 270 Shorts + 18 long, +1 from channel's own comment on كتاب 240 صفحة محدش عرف يقراه من 600 سنة!, 4 held for review not counted; no new distinct commenters (newest still صالح محمد (@صالحمحمد-ض3ع9ع) house 40); no unanswered comments, no new replies this run",
+   "cannons": "shares on city episodes = 6 (Studio analytics 2026-11-28 to 2026-12-25; check 2026-12-26 17:37-17:44 Cairo; 2026-12-26 shares not yet in analytics)"
   }
  },
  "rules": {
