@@ -32,9 +32,9 @@
   "40": "صالح محمد (@صالحمحمد-ض3ع9ع)",
   "41": "احمد علي محمد (@Ahmad_Ali_Mohamed)"
  },
- "previous_subscribers": 88,
+ "previous_subscribers": 89,
  "storm_nights_left": 6,
- "subscribers": 89,
+ "subscribers": 92,
  "rival_city": {
   "houses": 100000,
   "soldiers": 500000,
@@ -42,15 +42,15 @@
   "army_power": 1000000
  },
  "our_power": {
-  "houses": 89,
-  "soldiers": 161,
-  "tanks": 293,
+  "houses": 92,
+  "soldiers": 170,
+  "tanks": 294,
   "cannons": 7,
   "sources": {
-   "houses": "subscribers, YouTube Studio check 2026-12-27 15:37-15:42 Cairo: 89 (unchanged; 11 left to 100 tower)",
-   "soldiers": "likes on city episodes 1-17 = 161 (Studio check 2026-12-27 11:36-11:47 Cairo); analytics through 2026-12-26 show 160, lagging, kept 161",
-   "tanks": "293 all published comments on all channel videos including channel replies (Ahmed rule 2026-12-23); Studio check 2026-12-27 15:37-15:42 Cairo: 275 Shorts + 18 long, +1 channel pinned comment on ep18, 5 held for review not counted, no unreplied viewer comments, no new distinct commenter, 0 replies sent",
-   "cannons": "shares on city episodes = 7 (Studio analytics through 2026-12-26; check 2026-12-27 15:37-15:42 Cairo: ep1=2, ep4=2, ep6/9/15=1 each, ep18=0)"
+   "houses": "subscribers, YouTube Studio check 2026-12-27 18:11-18:17 Cairo: 92 (+3; 8 left to 100 tower)",
+   "soldiers": "likes on city episodes 1-17 = 161 (Studio check 2026-12-27 11:36-11:47 Cairo) + ep18 likes 9 (dashboard 2026-12-27 18:11-18:17 Cairo) = 170; analytics through 2026-12-26 show 160 for eps1-17, lagging",
+   "tanks": "294 all published comments on all channel videos including channel replies (Ahmed rule 2026-12-23); Studio check 2026-12-27 18:11-18:17 Cairo: 276 Shorts + 18 long, +1 channel pinned comment on new video, 5 held for review not counted, no unreplied viewer comments, no new distinct commenter, 0 replies sent",
+   "cannons": "shares on city episodes 1-17 = 7 (Studio analytics through 2026-12-26; check 2026-12-27 18:11-18:17 Cairo: ep1=2, ep4=2, ep6/9/15=1 each); ep18 shares not yet in analytics, kept 7"
   }
  },
  "rules": {
