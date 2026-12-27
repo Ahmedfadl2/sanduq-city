@@ -44,13 +44,13 @@
  "our_power": {
   "houses": 89,
   "soldiers": 161,
-  "tanks": 292,
+  "tanks": 293,
   "cannons": 7,
   "sources": {
-   "houses": "subscribers, YouTube Studio check 2026-12-27 13:54-14:05 Cairo: 89 (+1; 11 left to 100 tower)",
+   "houses": "subscribers, YouTube Studio check 2026-12-27 15:37-15:42 Cairo: 89 (unchanged; 11 left to 100 tower)",
    "soldiers": "likes on city episodes 1-17 = 161 (Studio check 2026-12-27 11:36-11:47 Cairo); analytics through 2026-12-26 show 160, lagging, kept 161",
-   "tanks": "292 all published comments on all channel videos including channel replies (Ahmed rule 2026-12-23); Studio check 2026-12-27 13:54-14:05 Cairo: 274 Shorts + 18 long, 4 held for review not counted, no unreplied viewer comments, no new distinct commenter",
-   "cannons": "shares on city episodes = 7 (Studio analytics through 2026-12-26; check 2026-12-27 13:54-14:05 Cairo: ep1=2, ep4=2, ep6/9/15=1 each)"
+   "tanks": "293 all published comments on all channel videos including channel replies (Ahmed rule 2026-12-23); Studio check 2026-12-27 15:37-15:42 Cairo: 275 Shorts + 18 long, +1 channel pinned comment on ep18, 5 held for review not counted, no unreplied viewer comments, no new distinct commenter, 0 replies sent",
+   "cannons": "shares on city episodes = 7 (Studio analytics through 2026-12-26; check 2026-12-27 15:37-15:42 Cairo: ep1=2, ep4=2, ep6/9/15=1 each, ep18=0)"
   }
  },
  "rules": {
