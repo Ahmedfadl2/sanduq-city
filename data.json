@@ -43,14 +43,14 @@
  },
  "our_power": {
   "houses": 88,
-  "soldiers": 157,
-  "tanks": 289,
+  "soldiers": 160,
+  "tanks": 291,
   "cannons": 6,
   "sources": {
-   "houses": "subscribers, YouTube Studio check 2026-12-27 00:37-00:47 Cairo: 88 (unchanged; 12 left to 100 tower)",
-   "soldiers": "likes on city episodes 1-17 = 157 (14+4+11+12+3+26+22+8+15+15+13+1+2+3+2+6+0; Studio check 2026-12-27 00:37-00:47 Cairo; ep14-17 verified live 3+2+6+0, ep1-13 analytics through 2026-12-25 matching baseline)",
-   "tanks": "289 all published comments on all channel videos including channel replies (Ahmed rule 2026-12-23); Studio recount video-by-video 2026-12-27 00:37-00:47 Cairo: 271 Shorts + 18 long, 4 held for review not counted; no new published comments since 2026-12-26 20:55, no unanswered comments, no new replies this run; added missed distinct commenter احمد علي محمد (@Ahmad_Ali_Mohamed) house 41 (published comments on city ep15/16 on 2026-12-26, already replied by channel)",
-   "cannons": "shares on city episodes = 6 (Studio analytics through 2026-12-25; check 2026-12-27 00:37-00:47 Cairo; 2026-12-26/27 shares not yet in analytics)"
+   "houses": "subscribers, YouTube Studio check 2026-12-27 01:37-01:41 Cairo: 88 (unchanged; 12 left to 100 tower)",
+   "soldiers": "likes on city episodes 1-17 = 160 (14+4+11+12+3+26+22+8+15+15+13+1+2+4+2+7+1; Studio check 2026-12-27 01:37-01:41 Cairo)",
+   "tanks": "291 all published comments on all channel videos including channel replies (Ahmed rule 2026-12-23); Studio recount 2026-12-27 01:37-01:41 Cairo: 273 Shorts + 18 long, 4 held for review not counted; new comment @-ninjatv1301 hearts on ep17 (already house 24, no new name), channel replied, reply counted",
+   "cannons": "shares on city episodes = 6 (Studio analytics through 2026-12-25; check 2026-12-27 01:37-01:41 Cairo; ep16/17 shares not yet in analytics)"
   }
  },
  "rules": {
