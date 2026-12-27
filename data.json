@@ -1,5 +1,5 @@
 {
- "episode": 17,
+ "episode": 18,
  "names": {
   "12": "احمد الريمكس",
   "13": "KinanBenazzouz",
@@ -32,7 +32,7 @@
   "40": "صالح محمد (@صالحمحمد-ض3ع9ع)",
   "41": "احمد علي محمد (@Ahmad_Ali_Mohamed)"
  },
- "previous_subscribers": 86,
+ "previous_subscribers": 88,
  "storm_nights_left": 6,
  "subscribers": 88,
  "rival_city": {
@@ -43,14 +43,14 @@
  },
  "our_power": {
   "houses": 88,
-  "soldiers": 160,
+  "soldiers": 161,
   "tanks": 291,
   "cannons": 6,
   "sources": {
-   "houses": "subscribers, YouTube Studio check 2026-12-27 01:37-01:41 Cairo: 88 (unchanged; 12 left to 100 tower)",
-   "soldiers": "likes on city episodes 1-17 = 160 (14+4+11+12+3+26+22+8+15+15+13+1+2+4+2+7+1; Studio check 2026-12-27 01:37-01:41 Cairo)",
-   "tanks": "291 all published comments on all channel videos including channel replies (Ahmed rule 2026-12-23); Studio recount 2026-12-27 01:37-01:41 Cairo: 273 Shorts + 18 long, 4 held for review not counted; new comment @-ninjatv1301 hearts on ep17 (already house 24, no new name), channel replied, reply counted",
-   "cannons": "shares on city episodes = 6 (Studio analytics through 2026-12-25; check 2026-12-27 01:37-01:41 Cairo; ep16/17 shares not yet in analytics)"
+   "houses": "subscribers, YouTube Studio check 2026-12-27 09:59-10:15 Cairo: 88 (unchanged; 12 left to 100 tower)",
+   "soldiers": "likes on city episodes 1-17 = 161 (14+4+11+12+3+26+22+8+15+15+13+1+2+4+3+7+1; Studio check 2026-12-27 09:59-10:15 Cairo, ep15 2->3)",
+   "tanks": "291 all published comments on all channel videos including channel replies (Ahmed rule 2026-12-23); Studio check 2026-12-27 09:59-10:15 Cairo: 273 Shorts + 18 long, 4 held for review not counted, no unreplied viewer comments, no new commenter",
+   "cannons": "shares on city episodes = 6 (Studio analytics through 2026-12-25; check 2026-12-27 09:59-10:15 Cairo; ep16/17 shares not yet in analytics)"
   }
  },
  "rules": {
