@@ -30,11 +30,13 @@
   "38": "Saly Saly (@SalySaly-q4c)",
   "39": "ام مريم (@ablaamara2390)",
   "40": "صالح محمد (@صالحمحمد-ض3ع9ع)",
-  "41": "احمد علي محمد (@Ahmad_Ali_Mohamed)"
+  "41": "احمد علي محمد (@Ahmad_Ali_Mohamed)",
+  "42": "عبدلله حافظ (@عبدللهحافظ-ل7ر)",
+  "43": "عبدلله المشرفي (@عبدللهالمشرفي-غ6ك)"
  },
  "previous_subscribers": 92,
  "storm_nights_left": 6,
- "subscribers": 96,
+ "subscribers": 97,
  "rival_city": {
   "houses": 100000,
   "soldiers": 500000,
@@ -42,15 +44,15 @@
   "army_power": 1000000
  },
  "our_power": {
-  "houses": 96,
-  "soldiers": 172,
-  "tanks": 295,
+  "houses": 97,
+  "soldiers": 176,
+  "tanks": 299,
   "cannons": 20,
   "sources": {
-   "houses": "subscribers, YouTube Studio check 2026-12-27 23:37-23:43 Cairo: 96 (unchanged; 4 left to 100 tower)",
-   "soldiers": "likes on city episodes 1-17 = 161 (Studio check 2026-12-27 11:36-11:47 Cairo) + ep18 likes 11 + ep19 likes 0 (per-video analytics confirmed 2026-12-27 23:37-23:43 Cairo) = 172; analytics may lag",
-   "tanks": "295 all published comments on all channel videos including channel replies (Ahmed rule 2026-12-23); Studio check 2026-12-27 23:37-23:43 Cairo: 277 Shorts + 18 long, -1 vs previous check 296 (reason not shown in Studio; recount confirmed twice), 6 held for review not counted, no unreplied viewer comments, no new distinct commenter, 0 replies sent",
-   "cannons": "shares on city episodes 1-17 = 7 (Studio analytics through 2026-12-26: ep1=2, ep4=2, ep6/9/15=1 each) + ep18 shares 13 + ep19 shares 0 (per-video analytics confirmed 2026-12-27 23:37-23:43 Cairo) = 20"
+   "houses": "subscribers, YouTube Studio check 2026-12-28 07:19-07:26 Cairo: 97 (+1; 3 left to 100 tower)",
+   "soldiers": "likes on city episodes 1-17 = 161 (prior Studio check; advanced analytics lagging to 2026-12-26) + ep18 likes 13 + ep19 likes 2 (per-video analytics 2026-12-28 07:19-07:26 Cairo) = 176; analytics may lag",
+   "tanks": "299 all published comments on all channel videos including channel replies (Ahmed rule 2026-12-23); Studio check 2026-12-28 07:19-07:26 Cairo: 280 Shorts + 18 long = 298 before reply, +1 channel reply sent to new commenter @عبدللهالمشرفي-غ6ك on ep18 = 299, 6 held for review not counted, new distinct commenters added houses 42-43 (incl. @عبدللهحافظ-ل7ر found unlisted), 1 reply sent",
+   "cannons": "shares on city episodes 1-17 = 7 (Studio analytics through 2026-12-26) + ep18 shares 13 + ep19 shares 0 (per-video analytics 2026-12-28 07:19-07:26 Cairo) = 20"
   }
  },
  "rules": {
