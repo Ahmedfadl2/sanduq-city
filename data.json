@@ -45,14 +45,14 @@
  },
  "our_power": {
   "houses": 97,
-  "soldiers": 180,
-  "tanks": 301,
-  "cannons": 20,
+  "soldiers": 181,
+  "tanks": 302,
+  "cannons": 25,
   "sources": {
-   "houses": "subscribers, YouTube Studio check 2026-12-28 15:27-15:33 Cairo: 97 (unchanged; 3 left to 100 tower)",
-   "soldiers": "likes on city episodes 1-17 = 160 (advanced analytics through 2026-12-26) + ep18 likes 15 + ep19 likes 5 + ep20 likes 0 (per-video analytics 2026-12-28 15:27-15:33 Cairo) = 180; ep20 analytics lagging, may rise",
-   "tanks": "301 all published comments on all channel videos including channel replies (Ahmed rule 2026-12-23); Studio check 2026-12-28 15:27-15:33 Cairo: 283 Shorts + 18 long = 301, 6 held for review not counted, no unreplied comments, 0 replies sent this run (+1 is ep20 pinned channel comment)",
-   "cannons": "shares on city episodes 1-17 = 7 (advanced analytics through 2026-12-26) + ep18 shares 13 + ep19 shares 0 + ep20 shares 0 (per-video analytics 2026-12-28 15:27-15:33 Cairo) = 20"
+   "houses": "subscribers, YouTube Studio check 2026-12-28 20:04-20:07 Cairo: 97 (unchanged; 3 left to 100 tower)",
+   "soldiers": "likes on city episodes 1-17 = 160 (advanced analytics through 2026-12-26) + ep18 likes 15 + ep19 likes 5 + ep20 likes 1 (per-video analytics 2026-12-28 20:04-20:07 Cairo) = 181",
+   "tanks": "302 all published comments on all channel videos including channel replies (Ahmed rule 2026-12-23); Studio check 2026-12-28 20:04-20:07 Cairo: 284 Shorts + 18 long = 302, 6 held for review not counted, no unreplied comments, 0 replies sent this run (+1 is channel comment on STENDEC short)",
+   "cannons": "shares on city episodes 1-17 = 7 (advanced analytics through 2026-12-26) + ep18 shares 13 + ep19 shares 5 + ep20 shares 0 (per-video analytics 2026-12-28 20:04-20:07 Cairo) = 25"
   }
  },
  "rules": {
