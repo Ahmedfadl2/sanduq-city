@@ -34,11 +34,12 @@
   "42": "عبدلله حافظ (@عبدللهحافظ-ل7ر)",
   "43": "عبدلله المشرفي (@عبدللهالمشرفي-غ6ك)",
   "44": "معاذ الحويطي (@معاذالحويطي-غ6د)",
-  "45": "MohamedMansouri"
+  "45": "MohamedMansouri",
+  "46": "محمود (@MahmoudGharib-s1n1s)"
  },
  "previous_subscribers": 97,
  "storm_nights_left": 6,
- "subscribers": 103,
+ "subscribers": 104,
  "rival_city": {
   "houses": 100000,
   "soldiers": 500000,
@@ -46,15 +47,15 @@
   "army_power": 1000000
  },
  "our_power": {
-  "houses": 103,
-  "soldiers": 201,
-  "tanks": 310,
+  "houses": 104,
+  "soldiers": 203,
+  "tanks": 313,
   "cannons": 25,
   "sources": {
-   "houses": "subscribers, YouTube Studio check 2026-12-29 16:42 Cairo: 103",
-   "soldiers": "likes city eps1-21=196 (previous Studio breakdown 2026-12-29 15:57 Cairo) + ep22 5 (Studio dashboard 2026-12-29 16:42 Cairo) = 201; Analytics through 2026-12-28 lagged at 191 for eps1-21",
-   "tanks": "310 all published comments incl channel replies (Ahmed rule 2026-12-23); Studio 2026-12-29 16:42 Cairo: 292 Shorts + 18 long = 310, 6 held not counted, no unreplied (new commenter MohamedMansouri on ep22 already replied by channel)",
-   "cannons": "shares city eps1-21=25 (Studio Analytics through 2026-12-28, checked 2026-12-29 16:42 Cairo); ep22 shares not yet in Analytics = 25"
+   "houses": "subscribers, YouTube Studio check 2026-12-29 18:53-19:02 Cairo: 104",
+   "soldiers": "likes city eps1-21=196 (previous Studio breakdown 2026-12-29 15:57 Cairo) + ep22 7 (Studio video analytics 2026-12-29 18:53-19:02 Cairo) = 203; Analytics through 2026-12-28 lagged at 191 for eps1-21",
+   "tanks": "313 all published comments incl channel replies (Ahmed rule 2026-12-23); Studio 2026-12-29 18:53-19:02 Cairo: 294 Shorts + 18 long = 312, 6 held not counted, +1 channel reply to MahmoudGharib on ep22 = 313",
+   "cannons": "shares city eps1-21=25 (Studio Analytics through 2026-12-28) + ep22 0 (video analytics 2026-12-29 18:53-19:02 Cairo) = 25"
   }
  },
  "rules": {
