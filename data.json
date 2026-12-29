@@ -39,7 +39,7 @@
  },
  "previous_subscribers": 97,
  "storm_nights_left": 6,
- "subscribers": 104,
+ "subscribers": 106,
  "rival_city": {
   "houses": 100000,
   "soldiers": 500000,
@@ -47,15 +47,15 @@
   "army_power": 1000000
  },
  "our_power": {
-  "houses": 104,
-  "soldiers": 204,
-  "tanks": 313,
-  "cannons": 25,
+  "houses": 106,
+  "soldiers": 213,
+  "tanks": 324,
+  "cannons": 31,
   "sources": {
-   "houses": "subscribers, YouTube Studio check 2026-12-29 20:26-20:31 Cairo: 104",
-   "soldiers": "likes city eps1-21=196 + ep22 8 + ep23 0 (Studio video analytics 2026-12-29 20:26-20:31 Cairo) = 204",
-   "tanks": "313 all published comments incl channel replies (Ahmed rule 2026-12-23); Studio content sum 2026-12-29 20:26-20:31 Cairo: 295 Shorts + 18 long = 313, 6 held not counted",
-   "cannons": "shares city eps1-21=25 + ep22 0 + ep23 0 (Studio 2026-12-29 20:26-20:31 Cairo) = 25"
+   "houses": "subscribers, YouTube Studio check 2026-12-29 23:40 Cairo: 106",
+   "soldiers": "likes city eps1-21=196 (Studio breakdown 2026-12-29, advanced analytics lagged at 191 through 2026-12-28) + ep22 8 + ep23 9 (Studio 2026-12-29 23:40 Cairo) = 213",
+   "tanks": "324 all published comments incl channel replies (Ahmed rule 2026-12-23); Studio content sum 2026-12-29 23:40 Cairo: 305 Shorts + 18 long = 323, held not counted, +1 channel reply to -ninjatv1301 on ep23 = 324",
+   "cannons": "shares city eps1-21=25 + ep22 0 + ep23 6 (Studio 2026-12-29 23:40 Cairo) = 31"
   }
  },
  "rules": {
