@@ -1,5 +1,5 @@
 {
- "episode": 22,
+ "episode": 23,
  "names": {
   "12": "احمد الريمكس",
   "13": "KinanBenazzouz",
@@ -50,10 +50,10 @@
   "tanks": 307,
   "cannons": 25,
   "sources": {
-   "houses": "subscribers, YouTube Studio check 2026-12-29 15:37-15:56 Cairo: 103 (+2)",
-   "soldiers": "likes city eps1-17=160 + ep18 17 + ep19 5 + ep20 1 + ep21 13 + ep22 3 (Studio/episode pages 2026-12-29 15:37-15:56 Cairo) = 199",
-   "tanks": "307 all published comments incl channel replies (Ahmed rule 2026-12-23); Studio 2026-12-29 15:37-15:56 Cairo: 289 Shorts + 18 long = 307, 6 held not counted",
-   "cannons": "shares city eps1-17=7 + ep18 13 + ep19 5 + ep20 0 + ep21 0 = 25 (Studio Analytics through 2026-12-28; ep22 shares not yet in Analytics at 2026-12-29 15:56 Cairo check)"
+   "houses": "subscribers, YouTube Studio check 2026-12-29 15:57-15:58 Cairo: 103 (crossed 100 tower)",
+   "soldiers": "likes city eps1-17=160 + ep18 17 + ep19 5 + ep20 1 + ep21 13 + ep22 3 (Studio Analytics 2026-12-29 15:57-15:58 Cairo) = 199",
+   "tanks": "307 all published comments incl channel replies (Ahmed rule 2026-12-23); Studio 2026-12-29 15:57-15:58 Cairo: 289 Shorts + 18 long = 307, 6 held not counted, no unreplied, 0 replies",
+   "cannons": "shares city eps1-17=7 + ep18 13 + ep19 5 + ep20 0 + ep21 0 + ep22 0 (Studio Analytics 2026-12-29 15:57-15:58 Cairo) = 25"
   }
  },
  "rules": {
