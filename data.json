@@ -48,14 +48,14 @@
  },
  "our_power": {
   "houses": 104,
-  "soldiers": 203,
+  "soldiers": 204,
   "tanks": 313,
   "cannons": 25,
   "sources": {
-   "houses": "subscribers, YouTube Studio check 2026-12-29 18:53-19:02 Cairo: 104",
-   "soldiers": "likes city eps1-21=196 (previous Studio breakdown 2026-12-29 15:57 Cairo) + ep22 7 (Studio video analytics 2026-12-29 18:53-19:02 Cairo) = 203; Analytics through 2026-12-28 lagged at 191 for eps1-21",
-   "tanks": "313 all published comments incl channel replies (Ahmed rule 2026-12-23); Studio 2026-12-29 18:53-19:02 Cairo: 294 Shorts + 18 long = 312, 6 held not counted, +1 channel reply to MahmoudGharib on ep22 = 313",
-   "cannons": "shares city eps1-21=25 (Studio Analytics through 2026-12-28) + ep22 0 (video analytics 2026-12-29 18:53-19:02 Cairo) = 25"
+   "houses": "subscribers, YouTube Studio check 2026-12-29 20:26-20:31 Cairo: 104",
+   "soldiers": "likes city eps1-21=196 + ep22 8 + ep23 0 (Studio video analytics 2026-12-29 20:26-20:31 Cairo) = 204",
+   "tanks": "313 all published comments incl channel replies (Ahmed rule 2026-12-23); Studio content sum 2026-12-29 20:26-20:31 Cairo: 295 Shorts + 18 long = 313, 6 held not counted",
+   "cannons": "shares city eps1-21=25 + ep22 0 + ep23 0 (Studio 2026-12-29 20:26-20:31 Cairo) = 25"
   }
  },
  "rules": {
