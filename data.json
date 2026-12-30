@@ -37,9 +37,9 @@
   "45": "MohamedMansouri",
   "46": "محمود (@MahmoudGharib-s1n1s)"
  },
- "previous_subscribers": 103,
+ "previous_subscribers": 107,
  "storm_nights_left": 6,
- "subscribers": 107,
+ "subscribers": 106,
  "rival_city": {
   "houses": 100000,
   "soldiers": 500000,
@@ -47,15 +47,15 @@
   "army_power": 1000000
  },
  "our_power": {
-  "houses": 107,
+  "houses": 106,
   "soldiers": 217,
-  "tanks": 338,
+  "tanks": 340,
   "cannons": 32,
   "sources": {
-   "houses": "subscribers, YouTube Studio check 2026-12-30 10:37-10:40 Cairo: 107",
-   "soldiers": "likes city eps1-21=200 + ep22 8 + ep23 9 (Studio per-episode engagement 2026-12-30 10:37-10:51 Cairo) = 217",
-   "tanks": "338 all published comments incl channel replies (Ahmed rule 2026-12-23); Studio content sum 2026-12-30 10:37-10:40 Cairo: 320 Shorts + 18 long = 338 (held not counted)",
-   "cannons": "shares city eps1-21=26 + ep22 0 + ep23 6 (Studio 2026-12-30 10:37-10:51 Cairo) = 32"
+   "houses": "subscribers, YouTube Studio check 2026-12-30 14:00-14:05 Cairo: 106",
+   "soldiers": "likes city eps1-21=200 + ep22 8 + ep23 9 + ep24 0 (Studio 2026-12-30 14:00-14:05 Cairo) = 217",
+   "tanks": "340 all published comments incl channel replies (Ahmed rule 2026-12-23); Studio content sum 2026-12-30 14:00-14:05 Cairo: 322 Shorts + 18 long = 340 (held not counted)",
+   "cannons": "shares city eps1-21=26 + ep22 0 + ep23 6 + ep24 0 (Studio 2026-12-30 14:00-14:05 Cairo) = 32"
   }
  },
  "rules": {
