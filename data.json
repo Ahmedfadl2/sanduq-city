@@ -39,7 +39,7 @@
  },
  "previous_subscribers": 105,
  "storm_nights_left": 5,
- "subscribers": 105,
+ "subscribers": 106,
  "rival_city": {
   "houses": 100000,
   "soldiers": 500000,
@@ -47,16 +47,17 @@
   "army_power": 1000000
  },
  "our_power": {
-  "houses": 105,
-  "soldiers": 222,
-  "tanks": 345,
+  "houses": 106,
+  "soldiers": 223,
+  "tanks": 348,
   "cannons": 32,
   "sources": {
-   "houses": "subscribers, YouTube Studio check 2026-12-31 12:37-12:46 Cairo: 105 (unchanged)",
-   "soldiers": "likes city eps1-21=200 (carried) + ep22 9 + ep23 10 + ep24 1 + ep25 2 (Studio engagement analytics 2026-12-31 12:37-12:46 Cairo) = 222",
-   "tanks": "345 all published comments incl channel replies (Ahmed rule 2026-12-23); Studio content sum 2026-12-31 12:37-12:46 Cairo: 327 Shorts + 18 long = 345 (6 held not counted); 0 new replies sent this check (no unreplied valid comment)",
-   "cannons": "shares city eps1-21=26 (carried) + ep22 0 + ep23 6 + ep24 0 + ep25 0 (Studio engagement analytics 2026-12-31 12:37-12:46 Cairo) = 32",
-   "vote_ep25": "0 votes for 1, 0 votes for 2 on ep25; no new vote comments at 2026-12-31 12:37-12:46 Cairo check"
+   "houses": "subscribers, YouTube Studio check 2026-12-31 14:36-14:41 Cairo: 106 (+1)",
+   "soldiers": "likes city eps1-21=200 (carried) + ep22 9 + ep23 10 + ep24 1 + ep25 2 + ep26 1 (Studio dashboard 2026-12-31 14:36-14:41 Cairo; engagement analytics lag to 2026-12-30) = 223",
+   "tanks": "348 all published comments incl channel replies (Ahmed rule 2026-12-23); Studio content sum 2026-12-31 14:36-14:41 Cairo: 330 Shorts + 18 long = 348 after 1 new channel reply (6 held not counted)",
+   "cannons": "shares city eps1-21=26 (carried) + ep22 0 + ep23 6 + ep24 0 + ep25 0 = 32; ep26 shares not yet in analytics (lag to 2026-12-30)",
+   "vote_ep25": "0 numeric votes for 1, 0 for 2 on ep25 at 2026-12-31 14:36-14:41 Cairo check (one worded comment favouring fortifying, already replied)",
+   "vote_ep26": "0 votes for 1, 0 votes for 2 on ep26; no replies to channel vote comment at 2026-12-31 14:36-14:41 Cairo check"
   }
  },
  "rules": {
