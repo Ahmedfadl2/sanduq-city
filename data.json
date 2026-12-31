@@ -49,15 +49,16 @@
  "our_power": {
   "houses": 106,
   "soldiers": 223,
-  "tanks": 351,
+  "tanks": 352,
   "cannons": 32,
   "sources": {
-   "houses": "subscribers, YouTube Studio check 2026-12-31 14:36-14:41 Cairo: 106 (+1)",
-   "soldiers": "likes city eps1-21=200 (carried) + ep22 9 + ep23 10 + ep24 1 + ep25 2 + ep26 1 (Studio dashboard 2026-12-31 14:36-14:41 Cairo; engagement analytics lag to 2026-12-30) = 223",
-   "tanks": "351 all published comments incl channel replies (Ahmed rule 2026-12-23); Studio content sum 2026-12-31 18:58-19:03 Cairo: 333 Shorts + 18 long = 351 after 1 new channel reply to @معاذالحويطي-غ6د on ep25 (held not counted)",
-   "cannons": "shares city eps1-21=26 (carried) + ep22 0 + ep23 6 + ep24 0 + ep25 0 = 32; ep26 shares not yet in analytics (lag to 2026-12-30)",
+   "houses": "subscribers, YouTube Studio check 2026-12-31 23:37-23:44 Cairo: 106 (unchanged)",
+   "soldiers": "likes city eps1-21=200 (carried) + ep22 9 + ep23 10 + ep24 1 + ep25 2 + ep26 1 + ep27 0 (Studio per-video engagement 2026-12-31 23:37-23:44 Cairo) = 223",
+   "tanks": "352 all published comments incl channel replies/pinned (Ahmed rule 2026-12-23); Studio content sum 2026-12-31 23:37-23:44 Cairo: 334 Shorts + 18 long = 352 (+1 pinned channel comment on ep27; held not counted; no new viewer comments, no replies posted)",
+   "cannons": "shares city eps1-21=26 (carried) + ep22 0 + ep23 6 + ep24 0 + ep25 0 + ep26 0 + ep27 0 (Studio per-video engagement 2026-12-31 23:37-23:44 Cairo) = 32",
    "vote_ep25": "0 numeric votes for 1, 0 for 2 on ep25 at 2026-12-31 14:36-14:41 Cairo check (one worded comment favouring fortifying, already replied)",
-   "vote_ep26": "0 votes for 1, 0 votes for 2 on ep26 at 2026-12-31 18:58-19:03 Cairo check; pinned vote comment has no replies"
+   "vote_ep26": "0 votes for 1, 0 votes for 2 on ep26 at 2026-12-31 23:37-23:44 Cairo check; pinned vote comment has no replies",
+   "vote_ep27": "0 votes for 1, 0 votes for 2 on ep27 at 2026-12-31 23:37-23:44 Cairo check; pinned vote comment has no replies"
   }
  },
  "rules": {
