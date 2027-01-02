@@ -48,19 +48,19 @@
  },
  "our_power": {
   "houses": 106,
-  "soldiers": 230,
-  "tanks": 364,
-  "cannons": 33,
+  "soldiers": 226,
+  "tanks": 362,
+  "cannons": 32,
   "sources": {
-   "houses": "subscribers, YouTube Studio check 2027-01-02 00:36-00:42 Cairo: 106 (unchanged)",
-   "soldiers": "likes city eps1-21=200 (carried) + ep22 9 + ep23 10 + ep24 1 + ep25 2 + ep26 2 + ep27 5 + ep28 0 + ep29 1 (ep29 per-video Analytics since publish, Studio check 2027-01-02 00:36-00:42 Cairo) = 230; channel Analytics lagged to 2026-12-31, ep28 analytics page errored so ep27/28 kept from prior check",
-   "tanks": "364 all published comments incl channel replies/pinned (Ahmed rule 2026-12-23); Studio content sum 2027-01-02 00:36-00:42 Cairo: 346 Shorts + 18 long = 364 (unchanged); held 6 not counted; no new viewer comments, no new replies",
-   "cannons": "shares city eps1-21=26 (carried) + ep22 0 + ep23 6 + ep24 0 + ep25 0 + ep26 0 + ep27 1 + ep28 0 + ep29 0 (ep29 per-video Analytics, Studio check 2027-01-02 00:36-00:42 Cairo) = 33; channel Analytics lagged to 2026-12-31",
+   "houses": "subscribers, YouTube Studio check 2027-01-02 01:52-01:56 Cairo: 106 (unchanged)",
+   "soldiers": "likes city eps1-21=200 (carried) + ep22 9 + ep23 10 + ep24 1 + ep25 2 + ep26 2 + ep27 1 + ep28 0 + ep29 1 = 226; eps22-29 verified per-video Analytics since publish, Studio check 2027-01-02 01:52-02:00 Cairo (ep27 corrected: previously recorded 5, actual likes 1)",
+   "tanks": "362 all published comments incl channel replies/pinned (Ahmed rule 2026-12-23); Studio content sum 2027-01-02 01:52-02:00 Cairo, counted twice: 344 Shorts (78+229+37) + 18 long = 362 (down 2 from 364 at 00:42 check); held 6 not counted; no new viewer comments, no new replies",
+   "cannons": "shares city eps1-21=26 (carried) + ep22 0 + ep23 6 + ep24 0 + ep25 0 + ep26 0 + ep27 0 + ep28 0 + ep29 0 = 32; eps22-29 verified per-video Analytics since publish, Studio check 2027-01-02 01:52-02:00 Cairo (ep27 share previously recorded 1 at 2027-01-01 22:36 check, now reads 0 twice)",
    "vote_ep25": "0 numeric votes for 1, 0 for 2 on ep25 at 2026-12-31 14:36-14:41 Cairo check (one worded comment favouring fortifying, already replied)",
    "vote_ep26": "0 votes for 1, 0 votes for 2 on ep26 at 2027-01-01 08:37-08:43 Cairo check; pinned vote comment only",
    "vote_ep27": "0 votes for 1, 0 votes for 2 on ep27 at 2027-01-01 09:58-10:01 Cairo check; continue story naturally (fortified tower, preparing attack)",
    "vote_ep28": "0 votes for 1, 0 votes for 2 on ep28 at 2027-01-01 22:36-22:40 Cairo check; pinned vote comment only (1 comment total), no viewer comments yet; ep29 not published yet",
-   "vote_ep29": "0 votes for 1, 0 votes for 2 on ep29 at 2027-01-02 00:36-00:42 Cairo check; pinned vote comment only, no viewer comments yet"
+   "vote_ep29": "0 votes for 1, 0 votes for 2 on ep29 at 2027-01-02 01:52-01:56 Cairo check; pinned vote comment only, no viewer comments yet"
   }
  },
  "rules": {
