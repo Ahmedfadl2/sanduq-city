@@ -49,18 +49,19 @@
  "our_power": {
   "houses": 106,
   "soldiers": 246,
-  "tanks": 364,
+  "tanks": 366,
   "cannons": 32,
   "sources": {
-   "houses": "subscribers, YouTube Studio check 2027-01-02 10:36-10:42 Cairo: 106 (unchanged)",
-   "soldiers": "likes city eps1-21=220 (Studio Analytics advanced, likes since creation thru 2026-12-31, per-episode recount 2027-01-02 10:43-10:45 Cairo; corrects carried snapshot 200 which missed late likes on old eps) + ep22 9 + ep23 10 + ep24 1 + ep25 2 + ep26 2 + ep27 1 + ep28 0 + ep29 1 = 246; Jan 1-2 likes on old eps not yet in Analytics, so 246 is a floor",
-   "tanks": "364 all published comments incl channel replies/pinned (Ahmed rule 2026-12-23); Studio content sum 2027-01-02 10:36-10:42 Cairo: 345 Shorts + 18 long = 363, +1 channel reply posted this check on ep29 to Maaz comment = 364 (346 Shorts + 18 long); held 6 not counted",
-   "cannons": "shares city eps1-21=26 (Studio Analytics advanced since creation thru 2026-12-31, per-episode recount 2027-01-02 10:46 Cairo, matches carried) + ep22 0 + ep23 6 + ep24 0 + ep25 0 + ep26 0 + ep27 0 + ep28 0 + ep29 0 = 32; ep28/29 shares not yet in Analytics (ends 2026-12-31)",
+   "houses": "subscribers, YouTube Studio check 2027-01-02 ~14:00-14:05 Cairo: 106 (unchanged)",
+   "soldiers": "likes city eps1-21=220 (Studio Analytics thru 2026-12-31, recount 2027-01-02 10:43-10:45 Cairo) + ep22 9 + ep23 10 + ep24 1 + ep25 2 + ep26 2 + ep27 1 + ep28 0 + ep29 1 + ep30 0 = 246 (ep28/29/30 likes rechecked 2027-01-02 ~14:00 Cairo: 0/1/0); Jan 1-2 likes on old eps not yet in Analytics, so 246 is a floor",
+   "tanks": "366 all published comments incl channel replies/pinned (Ahmed rule 2026-12-23); Studio content sum 2027-01-02 ~14:00-14:05 Cairo: 348 Shorts (69 videos) + 18 long = 366; held 6 not counted; +2 vs 364 morning check despite 4 new comments seen (ep30 pinned, pinned on Arabic-city video, Maaz comment on ep29 + channel reply) so 2 comments elsewhere were deleted/held, cause not shown in Studio; no new replies this check (unreplied filter empty)",
+   "cannons": "shares city eps1-21=26 (Studio Analytics thru 2026-12-31) + ep23 6, others 0 = 32; Analytics now thru 2027-01-01 (checked 2027-01-02 ~14:00 Cairo): ep28/29 not among videos with shares >0, ep30 published 2027-01-02 outside Analytics period, so no new confirmed shares",
    "vote_ep25": "0 numeric votes for 1, 0 for 2 on ep25 at 2026-12-31 14:36-14:41 Cairo check (one worded comment favouring fortifying, already replied)",
    "vote_ep26": "0 votes for 1, 0 votes for 2 on ep26 at 2027-01-01 08:37-08:43 Cairo check; pinned vote comment only",
    "vote_ep27": "0 votes for 1, 0 votes for 2 on ep27 at 2027-01-01 09:58-10:01 Cairo check; continue story naturally (fortified tower, preparing attack)",
    "vote_ep28": "0 votes for 1, 0 votes for 2 on ep28 at 2027-01-01 22:36-22:40 Cairo check; pinned vote comment only (1 comment total), no viewer comments yet; ep29 not published yet",
-   "vote_ep29": "0 votes for 1, 0 votes for 2 on ep29 at 2027-01-02 10:36-10:42 Cairo check; one viewer comment by Maaz (not a vote), channel replied asking 1 or 2; continue story naturally (fortified tower, preparing attack)"
+   "vote_ep29": "0 votes for 1, 0 votes for 2 on ep29 at 2027-01-02 10:36-10:42 Cairo check; one viewer comment by Maaz (not a vote), channel replied asking 1 or 2; continue story naturally (fortified tower, preparing attack)",
+   "vote_ep30": "0 votes for 1, 0 votes for 2 on ep30 at 2027-01-02 ~14:00-14:05 Cairo check; ep30 published that day ~13:55 Cairo with pinned vote comment, no viewer comments yet; continue story naturally (fortified tower, preparing attack)"
   }
  },
  "rules": {
